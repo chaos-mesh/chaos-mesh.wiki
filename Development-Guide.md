@@ -43,6 +43,7 @@ Then we can set up the k8s cluster with the script
 ```
 hack/kind-cluster-build.sh
 ```
-Now we have our enviroment done!
+Now we have our environment done!
 
 ## Develop A HelloWorldChaos
+After preparing the development environment, let's develop a new type of chaos, HelloWorldChaos, which only print a "hello world" message to log.
