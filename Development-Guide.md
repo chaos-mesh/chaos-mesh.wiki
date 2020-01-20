@@ -1,0 +1,1 @@
+As you see, we currently have many types of chaos such as IoChaos, NetworkChaos, PodChaos .etc. This guide aims to introduce the way to add new chaos type for chaos-mesh, which includes setting up the development environment and adding a hello-world chaos type.
