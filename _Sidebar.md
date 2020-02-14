@@ -1,0 +1,1 @@
+* [Get Started](https://github.com/pingcap/chaos-mesh#prerequisites)
