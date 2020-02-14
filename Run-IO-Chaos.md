@@ -1,5 +1,3 @@
-#Run IO Chaos
-
 This document helps you to build IO chaos experiments. 
 
 IO chaos allows you to simulate file system faults such as IO delay, 
