@@ -1,5 +1,3 @@
-# Set up the development environment
-
 This document walks you through the environment setup process for Chaos Mesh development.
 
 ## Prerequisites
