@@ -56,5 +56,5 @@ hack/kind-cluster-build.sh
 
 Congratulations! You are now all set up for Chaos Mesh development. Try the following tasks:
 
-- [Develop a New Chaos Type](./dev_hello_world.md)
+- [Develop a New Chaos Type](https://github.com/pingcap/chaos-mesh/wiki/Develop-a-New-Chaos)
 - [ ] [Add facilities to chaos daemon]
