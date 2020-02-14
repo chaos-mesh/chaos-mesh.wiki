@@ -1,5 +1,3 @@
-# Configure Sidecar ConfigMap
-
 This document guides user to define a specify sidecar ConfigMap for your application.
 
 ## Why need a specify Sidecar ConfigMap?
