@@ -1,5 +1,3 @@
-# Runn Pod Chaos
-
 This document helps you to build pod chaos experiments. 
 
 > **note:** 
