@@ -1,5 +1,3 @@
-# Run Network Chaos
-
 This document describes how to add network chaos experiments in Chaos Mesh.
 
 Network Chaos actions are mainly divided into the following two categories:
