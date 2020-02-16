@@ -12,5 +12,5 @@
 * [[Set up the development environment]]
 * [[Develop a New Chaos]]
 '''Weekly Update'''
-* [[2020]]
+* [[Weekly Update - 2020]]
 
