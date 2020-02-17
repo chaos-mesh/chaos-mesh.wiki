@@ -1,5 +1,5 @@
 
-## Weekly Update (Feb,08 - Feb,14)
+## Weekly Update (Feb,10 - Feb,16)
 
 *   **Enhancements**
     *   [Merge] Add annotations in helm chart [#204](https://github.com/pingcap/chaos-mesh/pull/204)
@@ -17,7 +17,7 @@
     *   [Merge] Fix errors in `hack/kind-cluster-build.sh` with helm3 [#208](https://github.com/pingcap/chaos-mesh/pull/208)
 
 
-## Weekly Update (Feb,01 - Feb,07)
+## Weekly Update (Feb 03, - Feb,09)
 
 *   **Enhancements**
     *   [Merge] NeworkChaos support containerd runtime [#164](https://github.com/pingcap/chaos-mesh/pull/164)
