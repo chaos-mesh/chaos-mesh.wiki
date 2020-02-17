@@ -6,7 +6,7 @@
     *   [Merge] Support prometheus metrics in chaos-daemon [#210](https://github.com/pingcap/chaos-mesh/pull/210)
     *   [Merge] Add etcd iochaos example [#224](https://github.com/pingcap/chaos-mesh/pull/224)
     *   [Merge] Add install.sh to install Chaos Mesh [#217](https://github.com/pingcap/chaos-mesh/pull/217)
-    *   [Merge] Support duration chaos for iochaos [#214](https://github.com/pingcap/chaos-mesh/pull/214)
+    *   [Merge] Support continuous mode for IO Chaos [#214](https://github.com/pingcap/chaos-mesh/pull/214)
     *   [Merge] Expose chaos controller metrics in helm chart [#228](https://github.com/pingcap/chaos-mesh/pull/228)
     *   [Merge] Add development guide [#160](https://github.com/pingcap/chaos-mesh/pull/160)
     *   [Merge] Add prometheus in helm chart [#230](https://github.com/pingcap/chaos-mesh/pull/230)
