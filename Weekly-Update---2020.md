@@ -1,3 +1,15 @@
+## Weekly Update (Feb,17 - Feb,23)
+
+*   **Enhancements**
+    *   [Merge] Support timechaos [#222](https://github.com/pingcap/chaos-mesh/pull/222)
+    *   [Merge] Improve unit test coverage [#232](https://github.com/pingcap/chaos-mesh/pull/232) [#267](https://github.com/pingcap/chaos-mesh/pull/267) [#268](https://github.com/pingcap/chaos-mesh/pull/268) [#271](https://github.com/pingcap/chaos-mesh/pull/271)
+    *   [Merge] Make pod/container-kill controlled by twophase controller in scheduler mode [#244](https://github.com/pingcap/chaos-mesh/pull/244)
+    *   [Merge] Support pprof in controller and daemon [#251](https://github.com/pingcap/chaos-mesh/pull/251) [#256](https://github.com/pingcap/chaos-mesh/pull/256)
+
+*   Others
+    *   [Merge] Makefile refine [#250](https://github.com/pingcap/chaos-mesh/pull/250)
+    *   [Merge] Specify target [#249](https://github.com/pingcap/chaos-mesh/pull/249) 
+    *   [Merge] Fix `Recursive variable 'PATH'` bug [#255](https://github.com/pingcap/chaos-mesh/pull/255)
 
 ## Weekly Update (Feb,10 - Feb,16)
 
