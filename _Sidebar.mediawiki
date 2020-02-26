@@ -1,8 +1,8 @@
 '''Contents'''
 * [[Home | Chaos Mesh Documentation]]
 * Get Started
-    * [[Get Started on kind]]
-    * [[Get Started on minikube]]
+  * [[Get Started on kind]]
+  * [[Get Started on minikube]]
 * [[FAQs]]
 '''User Guide'''
 * [[Configure Sidecar ConfigMap]]
