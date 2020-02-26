@@ -1,11 +1,12 @@
 '''Contents'''
 * [[Home | Chaos Mesh Documentation]]
-* Get Started
-  * [[Get Started on kind]]
-  * [[Get Started on minikube]]
 * [[FAQs]]
+''' Get Started'''
+* [[Get Started on kind]]
+* [[Get Started on minikube]]
 '''User Guide'''
-* [[Configure Sidecar ConfigMap]]
+* [[Deploy Chaos Mesh]]
+* [[Run Chaos Mesh]]
 * [[Run Pod Chaos]]
 * [[Run IO Chaos]]
 * [[Run Network Chaos]]
