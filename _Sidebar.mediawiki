@@ -7,14 +7,14 @@
 '''User Guide'''
 * [[Deploy Chaos Mesh]]
 * [[Run Chaos Mesh]]
+* Configure Chaos
+**[[Pod Chaos]]
+**[[IO Chaos]]
+**[[Network Chaos]]
 '''Development Guide'''
 * [[Development Overview]]
 * [[Set up the development environment]]
 * [[Develop a New Chaos]]
-* Chaos Hub
-**[[Pod Chaos]]
-**[[IO Chaos]]
-**[[Network Chaos]]
 '''Weekly Update'''
 * [[Weekly Update - 2020]]
 
