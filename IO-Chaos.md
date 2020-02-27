@@ -1,10 +1,8 @@
-This document helps you to build IO chaos experiments. 
-
 IO chaos allows you to simulate file system faults such as IO delay, 
 read/write errors, etc. It can inject delay and errno when you use the IO system calls such as `open`, `read` and `write`.
 
-> Note: IO Chaos can only be used if the relevant labels and annotations are set before the application is created. 
-> More info refer [here](#create-a-chaos-experiment)
+> **Note**: 
+>IO Chaos can only be used if the relevant labels and annotations are set before the application is created. For more information, refer to [Create a chaos experiment](#create-a-chaos-experiment)
 
 ## Prerequisites
 
@@ -47,13 +45,13 @@ ARGS="--pd=${CLUSTER_NAME}-pd:2379 \
 > If your application is TiDB cluster, you need to modify it at [_start_tikv.sh.tpl](https://github.com/pingcap/tidb-operator/blob/master/charts/tidb-cluster/templates/scripts/_start_tikv.sh.tpl). 
 > PD has the same issue with TiKV, you need to modity the data directory of pd at [_start_pd.sh.tpl](https://github.com/pingcap/tidb-operator/blob/master/charts/tidb-cluster/templates/scripts/_start_pd.sh.tpl).
 
-## Usage
+## Steps to run IO Chaos
 
 ### Configure a ConfigMap 
 
 Chaos Mesh uses sidecar container to inject IO chaos, 
 to fulfill this chaos you need to configure this sidecar container using a [ConfigMap](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/)
-You can refer this [document](sidecar_configmap.md) to define a specify ConfigMap for your application before starting your chaos experiment. 
+You can refer to this [document](sidecar_configmap.md) to define a ConfigMap for your application before starting your chaos experiment. 
 
 You can apply the ConfigMap defined for your application to Kubernetes cluster by using this command:
 
@@ -61,7 +59,7 @@ You can apply the ConfigMap defined for your application to Kubernetes cluster b
 kubectl apply -f app-configmap.yaml # app-configmap.yaml is the ConfigMap file 
 ```
 
-### Define the Chaos YAML file
+### Define the chaos config file
 
 Below is a sample YAML file of IO chaos:
 
