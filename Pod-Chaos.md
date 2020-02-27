@@ -1,8 +1,6 @@
-This document helps you to build pod chaos experiments. 
-
 > **note:** 
 > 
-> Chaos mesh does not currently support simulation injection of naked pods. And it only supports some specific pods, such as `deployment` 、`statefulset` 、`daemonset`. 
+> Chaos mesh does not currently support simulation injection of naked pods. It only supports some specific pods, such as `deployment`, `statefulset`, and `daemonset`. 
 
 Pod chaos allows you to simulate pod faults, specifically `pod failure` and `pod kill`. `pod failure` can be used to simulate a situation where a pod is down. In this case, the pod will be unavailable for a long time.
 
@@ -35,7 +33,7 @@ spec:
 
 > For more sample files, see [examples](../examples). You can edit them as needed. 
 
-Description:
+**Description**:
 
 * **action** defines the specific chaos action for the pod. In this case, it is pod failure.
 * **mode** defines the mode to run chaos action. Supported mode: `one / all / fixed / fixed-percent / random-max-percent`.
