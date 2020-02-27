@@ -1,5 +1,3 @@
-This document describes how to add network chaos experiments in Chaos Mesh.
-
 Network Chaos actions are mainly divided into the following two categories:
 
 - **Network Partition** action separates pods into several independent subnets by blocking communication between them.
@@ -48,7 +46,6 @@ Description:
 * **target** specifies the target for network partition.
 * **duration** defines the duration for each chaos experiment. In the sample file above, the network partition lasts for 10 seconds.
 * **scheduler** defines the scheduler rules for the running time of the chaos experiment. For more rule information, see <https://godoc.org/github.com/robfig/cron>.
-
 
 ## Netem Chaos Actions
 
