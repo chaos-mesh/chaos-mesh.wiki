@@ -1,9 +1,9 @@
 '''Contents'''
 * [[Home | Chaos Mesh Documentation]]
+* Get Started
+**[[Get Started on kind]]
+**[[Get Started on minikube]]
 * [[FAQs]]
-''' Get Started'''
-* [[Get Started on kind]]
-* [[Get Started on minikube]]
 '''User Guide'''
 * [[Deploy Chaos Mesh]]
 * [[Run Chaos Mesh]]
