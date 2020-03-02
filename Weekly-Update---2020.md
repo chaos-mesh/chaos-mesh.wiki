@@ -1,3 +1,23 @@
+## Weekly Update (Feb,24 - Mar,1)
+
+*   **Enhancements**
+    *   [Merge] Add event recorder to show chaos status [#245](https://github.com/pingcap/chaos-mesh/pull/245)
+    *   [Merge] Make clk_id configurable in timechaos [#276](https://github.com/pingcap/chaos-mesh/pull/276)
+    *   [Merge] Support cert-manager for certificate management [#277](https://github.com/pingcap/chaos-mesh/pull/277) [#275](https://github.com/pingcap/chaos-mesh/pull/275)
+    *   [Merge] Add validate admission webhook for chaos api [#279](https://github.com/pingcap/chaos-mesh/pull/279)
+    *   [Merge] Improve unit test coverage [#282](https://github.com/pingcap/chaos-mesh/pull/282) 
+    *   [Merge] Add the usage of install.sh in README.md [#247](https://github.com/pingcap/chaos-mesh/pull/247)
+
+*   **Bugfixes** 
+    *   [Merge] Fix imagePullPolicy in Chart file [#289](https://github.com/pingcap/chaos-mesh/pull/289)
+    *   [Merge] Fix controller receive duplicate chaos request [#285](https://github.com/pingcap/chaos-mesh/pull/285) 
+    *   [Merge] Fix event recorder name [#298](https://github.com/pingcap/chaos-mesh/pull/298)
+
+*   Others 
+    *   [Merge] Use tools.go to manage tools dependency [#281](https://github.com/pingcap/chaos-mesh/pull/281)
+    *   [Merge] Update timechaos document [#284](https://github.com/pingcap/chaos-mesh/pull/284)
+    *   [Merge] Fix typo [#287](https://github.com/pingcap/chaos-mesh/pull/287) [#296](https://github.com/pingcap/chaos-mesh/pull/296) [#297](https://github.com/pingcap/chaos-mesh/pull/297)
+
 ## Weekly Update (Feb,17 - Feb,23)
 
 *   **Enhancements**
