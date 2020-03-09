@@ -2,7 +2,6 @@
 
 *   **Enhancements**  
     *   [Merge] Support reorder in network delay chaos [#252](https://github.com/pingcap/chaos-mesh/pull/252) 
-    *   [Merge] Chaos collector database deployment to allow Affinity and Tolerations [#316](https://github.com/pingcap/chaos-mesh/pull/316)
     *   [Merge] Support kernel chaos [#273](https://github.com/pingcap/chaos-mesh/pull/273) [Key Feature]
     *   [Merge] Support configuring NodeSelectror, Affinity and Tolerations, and you can deploy MySQL more smartly for Chaos Dashboard [#316](https://github.com/pingcap/chaos-mesh/pull/316)
 
