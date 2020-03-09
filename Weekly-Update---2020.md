@@ -1,3 +1,26 @@
+## Weekly Update (Mar,2 - Mar,8)
+
+*   **Enhancements**  
+    *   [Merge] Support reorder in network delay chaos [#252](https://github.com/pingcap/chaos-mesh/pull/252) 
+    *   [Merge] Chaos collector database deployment to allow Affinity and Tolerations [#316](https://github.com/pingcap/chaos-mesh/pull/316)
+    *   [Merge] Support kernel chaos [#273](https://github.com/pingcap/chaos-mesh/pull/273) [Key Feature]
+    *   [Merge] Support configuring NodeSelectror, Affinity and Tolerations, and you can deploy MySQL more smartly for Chaos Dashboard [#316](https://github.com/pingcap/chaos-mesh/pull/316)
+
+*   **Bugfixes**  
+    *    [Merge] Fix unit test failure with proxy [#309](https://github.com/pingcap/chaos-mesh/pull/309)
+    *    [Merge] Fix event recorder name [#298](https://github.com/pingcap/chaos-mesh/pull/298) 
+    *    [Merge] Reduce the number of kind nodes to avoid creating cluster failures [#311](https://github.com/pingcap/chaos-mesh/pull/311) 
+
+*   Others 
+    *    [Merge] Add more chaos examples for web-show application [#315](https://github.com/pingcap/chaos-mesh/pull/315)
+    *    [Merge] Disable bpfki by default [#318](https://github.com/pingcap/chaos-mesh/pull/318)
+    *    [Merge] Increase the interval time that the `install.sh` checks pod status to optimize the user experience [#308](https://github.com/pingcap/chaos-mesh/pull/308)
+    *    [Merge] Support use mirror registry to pull docker image by using `install.sh` [#302](https://github.com/pingcap/chaos-mesh/pull/302) 
+    *    [Merge] Add the web-show example [#304](https://github.com/pingcap/chaos-mesh/pull/304) 
+    *    [Merge] Use helm3 as a default helm version to install Chaos Mesh in `install.sh` [#306](https://github.com/pingcap/chaos-mesh/pull/306)
+    *    [Merge] Fix typo [#296](https://github.com/pingcap/chaos-mesh/pull/296) [#297](https://github.com/pingcap/chaos-mesh/pull/297) 
+
+
 ## Weekly Update (Feb,24 - Mar,1)
 
 *   **Enhancements**
