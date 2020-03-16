@@ -31,7 +31,7 @@ spec:
     cron: "@every 2m"
 ```
 
-> For more sample files, see [examples](../examples). You can edit them as needed. 
+> For more sample files, see [examples](https://github.com/pingcap/chaos-mesh/blob/master/examples). You can edit them as needed. 
 
 **Description**:
 
@@ -67,4 +67,4 @@ spec:
     cron: "@every 1m"
 ```
 
-> For more sample files, see [examples](../examples). You can edit them as needed. 
+> For more sample files, see [examples](https://github.com/pingcap/chaos-mesh/blob/master/examples). You can edit them as needed. 
