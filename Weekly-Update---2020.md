@@ -1,3 +1,21 @@
+## Weekly Update (Mar,9 - Mar,15) 
+
+*   **Enhancements**   
+    * [Merge] Use the namespace of chaos object as the default namespace selector [#300](https://github.com/pingcap/chaos-mesh/pull/300)
+    * [Merge] Use the `pause` image to inject pod-failure chaos [#323](https://github.com/pingcap/chaos-mesh/pull/323)
+    * [Merge] Support multiple containers and multiple processes for time chaos [#325](https://github.com/pingcap/chaos-mesh/pull/325)
+
+*   **Bugfixes**  
+    * [Merge] Fix the length of fakeimage in time chaos [#331](https://github.com/pingcap/chaos-mesh/pull/331) 
+
+*   Others 
+    * [Merge] Update README [#324](https://github.com/pingcap/chaos-mesh/pull/324)  [#334](https://github.com/pingcap/chaos-mesh/pull/334) [#328](https://github.com/pingcap/chaos-mesh/pull/328) 
+    * [Merge] Chaos-daemon DaemonSet to allow Tolerations [#326](https://github.com/pingcap/chaos-mesh/pull/326)
+    * [Merge] Disable Kernal chaos by default [#318](https://github.com/pingcap/chaos-mesh/pull/318)
+    * [Merge] Lock version in Makefile [#330](https://github.com/pingcap/chaos-mesh/pull/330)
+    * [Merge] Add more examples for web-show [#315](https://github.com/pingcap/chaos-mesh/pull/315)
+    * [Merge] Add Unit test in `controllers/timechaos` [#314](https://github.com/pingcap/chaos-mesh/pull/314)
+
 ## Weekly Update (Mar,2 - Mar,8)
 
 *   **Enhancements**  
