@@ -35,7 +35,7 @@ spec:
     cron: "@every 15s"
 ```
 
-> For more sample files, see [examples](../examples). You can edit them as needed. 
+> For more sample files, see [examples](https://github.com/pingcap/chaos-mesh/tree/master/examples). You can edit them as needed. 
 
 Description:
 
@@ -57,7 +57,7 @@ There are 4 cases for netem chaos actions, namely loss, delay, duplicate, and co
 
 ### Network Loss
 
-A Network Loss action causes network packets to drop randomly. To add a Network Loss action, locate and edit the corresponding template in [/examples](../examples/network-loss-example.yaml).
+A Network Loss action causes network packets to drop randomly. To add a Network Loss action, locate and edit the corresponding template in [/examples](https://github.com/pingcap/chaos-mesh/blob/master/examples/network-loss-example.yaml).
 > In this case, two action specific attributes are required - loss and correlation.
 >
 > ```yaml
@@ -71,7 +71,7 @@ A Network Loss action causes network packets to drop randomly. To add a Network 
 
 ### Network Delay
 
-A Network Delay action causes delays in message sending. To add a Network Delay action, locate and edit the corresponding template in [/examples](../examples/network-delay-example.yaml).
+A Network Delay action causes delays in message sending. To add a Network Delay action, locate and edit the corresponding template in [/examples](https://github.com/pingcap/chaos-mesh/blob/master/examples/network-delay-example.yaml).
 > In this case, three action specific attributes are required - correlation, jitter, and latency.
 >
 >```yaml
@@ -88,7 +88,7 @@ A Network Delay action causes delays in message sending. To add a Network Delay 
 
 ### Network Duplicate
 
-A Network Duplicate action causes packet duplication. To add a Network Duplicate action, locate and edit the corresponding template in [/examples](../examples/network-duplicate-example.yaml).
+A Network Duplicate action causes packet duplication. To add a Network Duplicate action, locate and edit the corresponding template in [/examples](https://github.com/pingcap/chaos-mesh/blob/master/examples/network-duplicate-example.yaml).
 > In this case, two attributes are required - correlation and duplicate.
 >
 >```yaml
@@ -101,7 +101,7 @@ A Network Duplicate action causes packet duplication. To add a Network Duplicate
 
 ### Network Corrupt
 
-A Network Corrupt action causes packet corruption. To add a Network Corrupt action, locate and edit the corresponding template in [/examples](../examples/network-corrupt-example.yaml).
+A Network Corrupt action causes packet corruption. To add a Network Corrupt action, locate and edit the corresponding template in [/examples](https://github.com/pingcap/chaos-mesh/blob/master/examples/network-corrupt-example.yaml).
 > In this case, two action specific attributes are required - correlation and corrupt.
 >
 >```yaml
