@@ -1,3 +1,21 @@
+## Weekly Update (Mar,16 - Mar,22)
+
+*   **Enhancements**
+    * [Merge] Use webhook.Validator to refactoring validator [#338](https://github.com/pingcap/chaos-mesh/pull/338)
+
+*   **Bugfixes**
+    * [Merge] Fix install Chaos Mesh with helm3 on Kubernetes v1.12.8 failed issue [#354](https://github.com/pingcap/chaos-mesh/pull/354) 
+
+*   Others 
+    * [Merge] Add unit tests [#337](https://github.com/pingcap/chaos-mesh/pull/337) [#342](https://github.com/pingcap/chaos-mesh/pull/337)
+    * [Merge] Update Makefile add groupimports command to `.PHONY` [#343](https://github.com/pingcap/chaos-mesh/pull/343)
+    * [Merge] Upgrade front-end dependencies [#339](https://github.com/pingcap/chaos-mesh/pull/339) [#340](https://github.com/pingcap/chaos-mesh/pull/340)
+    * [Merge] Add stale github action to close stale issues/prs [#349](https://github.com/pingcap/chaos-mesh/pull/349) 
+    * [Merge] Update web-show example [#348](https://github.com/pingcap/chaos-mesh/pull/348)
+    * [Merge] Fix a wrong pd iochaos example [#347](https://github.com/pingcap/chaos-mesh/pull/347)
+    * [Merge] Add Blog links to README [#364](https://github.com/pingcap/chaos-mesh/pull/364)
+    * [Merge] Fix typo and update doc [#351](https://github.com/pingcap/chaos-mesh/pull/351)
+
 ## Weekly Update (Mar,9 - Mar,15) 
 
 *   **Enhancements**   
