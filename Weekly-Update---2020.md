@@ -1,3 +1,26 @@
+## Weekly Update (Mar,23 - Mar,29)
+
+*   **Enhancements**
+    * [Merge] Support bandwidth limit feature [#350](https://github.com/pingcap/chaos-mesh/pull/350)
+    * [Merge] Add Netem as new action for applying delay, loss, dup  at same time [#353](https://github.com/pingcap/chaos-mesh/pull/353)
+
+*   **Bugfixes**
+    * [Merge] Add post-upgrade hook when helm upgrade [#369](https://github.com/pingcap/chaos-mesh/pull/369)
+    * [Merge] Add default value for `caBundle` field [#354](https://github.com/pingcap/chaos-mesh/pull/354)
+
+*   Others
+    * [Merge] Calculate time chaos offset automatically [#375](https://github.com/pingcap/chaos-mesh/pull/375)
+    * [Merge] Set default value for correlation and jitter of NetworkChaos [#361](https://github.com/pingcap/chaos-mesh/pull/361)
+    * [Merge] Add e2e framework #322
+    * [Merge] Update controller-gen version v0.2.5 [#359](https://github.com/pingcap/chaos-mesh/pull/359) 
+    * [Merge] Support helm3 in `make install` [#360](https://github.com/pingcap/chaos-mesh/pull/360)
+    * [Merge] Add build args to make jobs in image-chaos-kernel [#372](https://github.com/pingcap/chaos-mesh/pull/372)
+    * [Merge] Build dashboard-server-frontend in docker [#377](https://github.com/pingcap/chaos-mesh/pull/377) 
+    * [Merge] Build binary without vet and fmt [#374](https://github.com/pingcap/chaos-mesh/pull/374) 
+    * [Merge] Remove scripts directory from `.dockerignore` file [#380](https://github.com/pingcap/chaos-mesh/pull/380)
+    * [Merge] Fix wrong filename of .dockerignore [#388](https://github.com/pingcap/chaos-mesh/pull/388)
+    * [Merge] Fix test unnamed results of the same type may be confusing warning [#385](https://github.com/pingcap/chaos-mesh/pull/385)
+
 ## Weekly Update (Mar,16 - Mar,22)
 
 *   **Enhancements**
