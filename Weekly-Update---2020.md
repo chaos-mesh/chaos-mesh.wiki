@@ -1,3 +1,17 @@
+## Weekly Update (Mar,30 - Apr,5)
+
+*   **Enhancements**
+    * [Merge] Using more Validator and Defaulter, more friendly for user [#387](https://github.com/pingcap/chaos-mesh/pull/387) 
+    * [Merge] Add permission to approve certificate on Kubernetes 1.18 [#402](https://github.com/pingcap/chaos-mesh/pull/402) 
+
+*   Others
+    * [Merge] Fix test unnamed results of the same type may be confusing warning [#385](https://github.com/pingcap/chaos-mesh/pull/385)   
+    * [Merge] Fix wrong filename of .dockerignore [#388](https://github.com/pingcap/chaos-mesh/pull/388) 
+    * [Merge] Clarify the usage of the value field in PodChaos [#389](https://github.com/pingcap/chaos-mesh/pull/389)   
+    * [Merge] Update Makefile to make building faster and stable [#394](https://github.com/pingcap/chaos-mesh/pull/394) [#395](https://github.com/pingcap/chaos-mesh/pull/395) [#396](https://github.com/pingcap/chaos-mesh/pull/396) 
+    * [Merge] Fix chaosfs pseudo random Errno UT [#398](https://github.com/pingcap/chaos-mesh/pull/398) 
+    * [Merge] Remove unused code in util file [#397](https://github.com/pingcap/chaos-mesh/pull/397)  
+
 ## Weekly Update (Mar,23 - Mar,29)
 
 *   **Enhancements**
