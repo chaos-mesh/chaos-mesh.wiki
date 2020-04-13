@@ -1,3 +1,8 @@
+## Weekly Update (Apr,6 - Apr,12)
+
+*   Others
+    * [Merge] Replace logo to Chaos Mesh™ [#410](https://github.com/pingcap/chaos-mesh/pull/410)
+
 ## Weekly Update (Mar,30 - Apr,5)
 
 *   **Enhancements**
