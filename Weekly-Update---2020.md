@@ -1,3 +1,13 @@
+## Weekly Update (Apr,13 - Apr,19)
+
+*   **Enhancements**
+    * [Merge] Support pause experiments [#370](https://github.com/pingcap/chaos-mesh/pull/370) 
+
+*   Others
+    * [Merge] Improve Makefile for prepare for e2e test [#417](https://github.com/pingcap/chaos-mesh/pull/471)
+    * [Merge] Format some codes with `gofmt -s` [#428](https://github.com/pingcap/chaos-mesh/pull/428) [#429](https://github.com/pingcap/chaos-mesh/pull/429)
+    * [Merge] Add e2e tests into CI [#408](https://github.com/pingcap/chaos-mesh/pull/408)
+
 ## Weekly Update (Apr,6 - Apr,12)
 
 *   Others
