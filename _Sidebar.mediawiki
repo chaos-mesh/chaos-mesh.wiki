@@ -6,7 +6,6 @@
 * [[FAQs]]
 '''User Guide'''
 * [[Deploy Chaos Mesh]]
-* [[Deploy Chaos Mesh v0.8.0]]
 * [[Run Chaos Mesh]]
 * Configure Chaos
 **[[Pod Chaos]]
