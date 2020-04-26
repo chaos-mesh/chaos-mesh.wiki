@@ -18,4 +18,5 @@
 * [[Develop a New Chaos]]
 '''Weekly Update'''
 * [[Weekly Update - 2020]]
+'''Release Notes'''
 
