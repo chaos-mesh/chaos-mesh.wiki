@@ -19,4 +19,5 @@
 '''Weekly Update'''
 * [[Weekly Update - 2020]]
 '''Release Notes'''
+* [[v0.8.0]]
 
