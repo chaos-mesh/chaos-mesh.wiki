@@ -1,3 +1,16 @@
+## Weekly Update (Apr,20 - Apr,26)
+
+*   **Enhancements**
+    * [Merge] Add a new `StressChaos` to generate plenty of stresses [#332](https://github.com/pingcap/chaos-mesh/pull/332)
+    * [Merge] Filter netem related chaos with pod [#403](https://github.com/pingcap/chaos-mesh/pull/403)
+
+*   Others
+    * [Merge] Add Github action to run unit test [#438](https://github.com/pingcap/chaos-mesh/pull/438)
+    * [Merge] Remove unused mkdir [#436](https://github.com/pingcap/chaos-mesh/pull/436)
+    * [Merge] Add more e2e cases [#437](https://github.com/pingcap/chaos-mesh/pull/437) [#440](https://github.com/pingcap/chaos-mesh/pull/440) [#442](https://github.com/pingcap/chaos-mesh/pull/442) [#441](https://github.com/pingcap/chaos-mesh/pull/441)
+    * [Merge] Add Gosec to CI check [#421](https://github.com/pingcap/chaos-mesh/pull/421) 
+    * [Merge] Add missing namespaces to helm templates [#443](https://github.com/pingcap/chaos-mesh/pull/443) 
+
 ## Weekly Update (Apr,13 - Apr,19)
 
 *   **Enhancements**
