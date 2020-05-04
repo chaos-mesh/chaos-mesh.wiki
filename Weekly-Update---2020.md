@@ -1,3 +1,12 @@
+## Weekly Update (Apr,27 - May,03)
+
+*   **Enhancements**
+    * [Merge] Init chaos-server component [#419](https://github.com/pingcap/chaos-mesh/pull/419)
+    * [Merge] Init chaos-dashboard UI [#445](https://github.com/pingcap/chaos-mesh/pull/445)
+
+*   Others
+    * [Merge] Update CI action [#452](https://github.com/pingcap/chaos-mesh/pull/452)
+
 ## Weekly Update (Apr,20 - Apr,26)
 
 *   **Enhancements**
