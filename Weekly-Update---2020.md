@@ -1,3 +1,18 @@
+## Weekly Update (May,04 - May,10)
+
+*   **Enhancements**
+    * [Merge] Use a global config to keep daemon ports [#460](https://github.com/pingcap/chaos-mesh/pull/460)
+    * [Merge] Remove hook from helm chart [#459](https://github.com/pingcap/chaos-mesh/pull/459)
+    * [Merge] Support force clean finalizer in networkchaos/netem [#415](https://github.com/pingcap/chaos-mesh/pull/415)
+
+*   Others
+    * [Merge] Update README.md [#467](https://github.com/pingcap/chaos-mesh/pull/467) [#471](https://github.com/pingcap/chaos-mesh/pull/471)
+    * [Merge] Update document [#467](https://github.com/pingcap/chaos-mesh/pull/469) [#470](https://github.com/pingcap/chaos-mesh/pull/470)
+    * [Merge] And IOChaos e2e test [#449](https://github.com/pingcap/chaos-mesh/pull/449) 
+    * [Merge] Revise e2e port-forward function [#473](https://github.com/pingcap/chaos-mesh/pull/473)
+    * [Merge] Replace Nginx application with e2e helper application in pod failure e2e test [#476](https://github.com/pingcap/chaos-mesh/pull/476)
+
+
 ## Weekly Update (Apr,27 - May,03)
 
 *   **Enhancements**
