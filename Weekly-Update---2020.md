@@ -1,3 +1,16 @@
+## Weekly Update (May,11 - May,17)
+
+*   **Enhancements**
+    * [Merge] Support force clean finalizers [#415](https://github.com/pingcap/chaos-mesh/pull/415) [#478](https://github.com/pingcap/chaos-mesh/pull/478) 
+    * [Merge] Validate the scheduler [#461](https://github.com/pingcap/chaos-mesh/pull/461)
+    * [Merge] Make chaos-server runnable and init store pkg [#472](https://github.com/pingcap/chaos-mesh/pull/472) 
+    * [Merge] Support helm-less install [#466](https://github.com/pingcap/chaos-mesh/pull/466) [#506](https://github.com/pingcap/chaos-mesh/pull/506) [#511](https://github.com/pingcap/chaos-mesh/pull/511)
+    * [Merge] New UI implementation of creating a new experiment [#481](https://github.com/pingcap/chaos-mesh/pull/481) 
+
+*   Others
+    * [Merge] And more e2e tests and improve e2e tests [#449](https://github.com/pingcap/chaos-mesh/pull/449) [#473](https://github.com/pingcap/chaos-mesh/pull/473) [#476](https://github.com/pingcap/chaos-mesh/pull/476) [#504](https://github.com/pingcap/chaos-mesh/pull/504) [#497](https://github.com/pingcap/chaos-mesh/pull/497)
+    * [Merge] Update documentation [#469](https://github.com/pingcap/chaos-mesh/pull/469) [#470](https://github.com/pingcap/chaos-mesh/pull/470) [#471](https://github.com/pingcap/chaos-mesh/pull/471) 
+
 ## Weekly Update (May,04 - May,10)
 
 *   **Enhancements**
