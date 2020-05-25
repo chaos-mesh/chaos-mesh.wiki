@@ -1,3 +1,25 @@
+## Weekly Update (May,18 - May,24)
+
+*   **Enhancements**
+    * [Merge] Record chaos event to DB store [#507](https://github.com/pingcap/chaos-mesh/pull/507)
+    * [Merge] Archive experiment to DB store [#518](https://github.com/pingcap/chaos-mesh/pull/518)
+    * [Merge] Use annotation to pause chaos [#517](https://github.com/pingcap/chaos-mesh/pull/517)
+    * [Merge] Refactor sidecar ConfigMap [#502](https://github.com/pingcap/chaos-mesh/pull/502) 
+    * [Merge] Add swagger UI [#527](https://github.com/pingcap/chaos-mesh/pull/527)
+    * [Merge] Use taily-build to speed up binary building [#549](https://github.com/pingcap/chaos-mesh/pull/549)
+    * [Merge] Support common, create/delete/list experiment, event, state  API [#499](https://github.com/pingcap/chaos-mesh/pull/499) [#512](https://github.com/pingcap/chaos-mesh/pull/512) [#523](https://github.com/pingcap/chaos-mesh/pull/523) [#525](https://github.com/pingcap/chaos-mesh/pull/525) [#526](https://github.com/pingcap/chaos-mesh/pull/526) [#524](https://github.com/pingcap/chaos-mesh/pull/524) [#532](https://github.com/pingcap/chaos-mesh/pull/532) [#536](https://github.com/pingcap/chaos-mesh/pull/536) [#542](https://github.com/pingcap/chaos-mesh/pull/542) [#538](https://github.com/pingcap/chaos-mesh/pull/538) 
+
+*   **Bugfixes**
+    * [Merge] Fix kernel chaos panic [#537](https://github.com/pingcap/chaos-mesh/pull/537)
+
+*   Others 
+    * [Merge] Add gen proto script [#519](https://github.com/pingcap/chaos-mesh/pull/519)
+    * [Merge] Add injected grpc method [#513](https://github.com/pingcap/chaos-mesh/pull/513)
+    * [Merge] Refactor nextStart and nextRecover [#514](https://github.com/pingcap/chaos-mesh/pull/514) [#530](https://github.com/pingcap/chaos-mesh/pull/530) 
+    * [Merge] Rename field to pod records [#529](https://github.com/pingcap/chaos-mesh/pull/529)
+    * [Merge] Disable ptrace unit test temporarily [#531](https://github.com/pingcap/chaos-mesh/pull/531)
+    * [Merge] Refine docs [#505](https://github.com/pingcap/chaos-mesh/pull/505)
+
 ## Weekly Update (May,11 - May,17)
 
 *   **Enhancements**
