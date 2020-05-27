@@ -51,7 +51,7 @@ ARGS="--pd=${CLUSTER_NAME}-pd:2379 \
 
 Chaos Mesh uses sidecar container to inject IO chaos, 
 to fulfill this chaos you need to configure this sidecar container using a [ConfigMap](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/)
-You can refer to this [document](https://github.com/pingcap/chaos-mesh/blob/master/doc/sidecar_configmap.md) to define a ConfigMap for your application before starting your chaos experiment. 
+You can refer to this [document](https://github.com/pingcap/chaos-mesh/blob/master/docs/sidecar_configmap.md) to define a ConfigMap for your application before starting your chaos experiment. 
 
 You can apply the ConfigMap defined for your application to Kubernetes cluster by using this command:
 
