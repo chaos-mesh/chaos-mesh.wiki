@@ -1,3 +1,22 @@
+## Weekly Update (May,25 - May,31)
+
+*   **Enhancements**
+    * [Merge] Implement chaos dashboard API, including archive/update/pause/restart/delete/query experiments, filter pods, update state and etc  [#558](https://github.com/pingcap/chaos-mesh/pull/558) [#542](https://github.com/pingcap/chaos-mesh/pull/542) [#526](https://github.com/pingcap/chaos-mesh/pull/526) [#559](https://github.com/pingcap/chaos-mesh/pull/559) [#541](https://github.com/pingcap/chaos-mesh/pull/541) [#538](https://github.com/pingcap/chaos-mesh/pull/538) [#546](https://github.com/pingcap/chaos-mesh/pull/546) [#524](https://github.com/pingcap/chaos-mesh/pull/524) [#570](https://github.com/pingcap/chaos-mesh/pull/570) [#564](https://github.com/pingcap/chaos-mesh/pull/564) [#556](https://github.com/pingcap/chaos-mesh/pull/5556) [#572](https://github.com/pingcap/chaos-mesh/pull/572)
+    * [Merge] Support deploying chaos dashboard by Helm [#554}(https://github.com/pingcap/chaos-mesh/pull/554)
+    * [Merge] Implement the UI of creating a new experiment, experiment list and experiment detail page [#541](https://github.com/pingcap/chaos-mesh/pull/541) 
+
+*   **Bugfixes**
+    * [Merge] Fix stale injection config [#548](https://github.com/pingcap/chaos-mesh/pull/548)
+    * [Merge] Fix pause resume logic [#479](https://github.com/pingcap/chaos-mesh/pull/579)
+    * [Merge] Fix StressChaos CRD [#551](https://github.com/pingcap/chaos-mesh/pull/551)
+
+*   Others 
+    * [Merge] StressChaos extension for more stress-ng options [#515](https://github.com/pingcap/chaos-mesh/pull/515)
+    * [Merge] Use taily-build and cache `$(GOBIN)` to speed up binary building  [#549](https://github.com/pingcap/chaos-mesh/pull/549) [#555](https://github.com/pingcap/chaos-mesh/pull/555)
+    * [Merge] Add metrics for chaos CRD [#528](https://github.com/pingcap/chaos-mesh/pull/528) 
+    * [Merge] Force the developer to `make check` before create a PR [#553](https://github.com/pingcap/chaos-mesh/pull/553)
+    * [Merge] Some tiny fixes  [#562](https://github.com/pingcap/chaos-mesh/pull/562) [#568](https://github.com/pingcap/chaos-mesh/pull/568) [#567](https://github.com/pingcap/chaos-mesh/pull/567) [#566](https://github.com/pingcap/chaos-mesh/pull/566)
+
 ## Weekly Update (May,18 - May,24)
 
 *   **Enhancements**
