@@ -1,3 +1,20 @@
+## Weekly Update (May,1 - May,6)
+
+*   **Enhancements** 
+    * [Merge] Implement experiment detail, update experiment, filter pods [#564](https://github.com/pingcap/chaos-mesh/pull/564) [#570](https://github.com/pingcap/chaos-mesh/pull/570) [#556](https://github.com/pingcap/chaos-mesh/pull/556) 
+    * [Merge] Support creating the experiment by the dashboard UI [#577](https://github.com/pingcap/chaos-mesh/pull/577) 
+    * [Merge] Support show the experiment lists and detail on dashboard UI [#593](https://github.com/pingcap/chaos-mesh/pull/593) [#597](https://github.com/pingcap/chaos-mesh/pull/597)
+
+*   **Bugfixes**
+    * [Merge] Fix controller-manager panic [#590](https://github.com/pingcap/chaos-mesh/pull/590) 
+    * [Merge] Fix some chaos dashboard bugs [#574](https://github.com/pingcap/chaos-mesh/pull/574) [#575](https://github.com/pingcap/chaos-mesh/pull/575) [#576](https://github.com/pingcap/chaos-mesh/pull/576) [#580](https://github.com/pingcap/chaos-mesh/pull/580) [#578](https://github.com/pingcap/chaos-mesh/pull/578) [#586](https://github.com/pingcap/chaos-mesh/pull/586) [#588](https://github.com/pingcap/chaos-mesh/pull/588) [#582](https://github.com/pingcap/chaos-mesh/pull/582)  
+
+*   Others
+    * [Merge] Fix groupimport in CI [#573](https://github.com/pingcap/chaos-mesh/pull/573) 
+    * [Merge] Add boilerplate check [#565](https://github.com/pingcap/chaos-mesh/pull/565)
+    * [Merge] Support deploying chaos-dashboard by `install.sh` [#584](https://github.com/pingcap/chaos-mesh/pull/584)
+    * [Merge] Simplify the deploy of web-show example [#595](https://github.com/pingcap/chaos-mesh/pull/595)
+
 ## Weekly Update (May,25 - May,31)
 
 *   **Enhancements**
