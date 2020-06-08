@@ -1,4 +1,4 @@
-## Weekly Update (May,1 - May,6)
+## Weekly Update (June,1 - June,7)
 
 *   **Enhancements** 
     * [Merge] Implement experiment detail, update experiment, filter pods [#564](https://github.com/pingcap/chaos-mesh/pull/564) [#570](https://github.com/pingcap/chaos-mesh/pull/570) [#556](https://github.com/pingcap/chaos-mesh/pull/556) 
