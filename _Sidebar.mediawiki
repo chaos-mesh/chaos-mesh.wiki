@@ -1,23 +1,4 @@
-'''Contents'''
-* [[Home | Chaos Mesh Documentation]]
-* Get Started
-**[[Get Started on kind]]
-**[[Get Started on minikube]]
-* [[FAQs]]
-'''User Guide'''
-* [[Deploy Chaos Mesh]]
-* [[Run Chaos Mesh]]
-* Configure Chaos
-**[[Pod Chaos]]
-**[[IO Chaos]]
-**[[Network Chaos]]
-**[[Time Chaos]]
-'''Development Guide'''
-* [[Development Overview]]
-* [[Set up the development environment]]
-* [[Develop a New Chaos]]
 '''Weekly Update'''
 * [[Weekly Update - 2020]]
-'''Release Notes'''
-* [[v0.8.0]]
+
 
