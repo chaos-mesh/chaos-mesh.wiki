@@ -1,3 +1,26 @@
+## Weekly Update (June,8 - June,14) 
+
+*   **Enhancements** 
+    * [Merge] UI: enhance layout in different screen [#612](https://github.com/pingcap/chaos-mesh/pull/612)
+    * [Merge] Delete experiments, pod_records and events whose finish time exceeds TTL [#583](https://github.com/pingcap/chaos-mesh/pull/583) 
+    * [Merge] Define an environment variables config struct for chaos controller [#598](https://github.com/pingcap/chaos-mesh/pull/598)
+
+*   **Bugfixes**
+    * [Merge] Fix UI: only schedule mode in pod(container)-kill [#597](https://github.com/pingcap/chaos-mesh/pull/597)
+    * [Merge] Fix UI: save container_name [#603](https://github.com/pingcap/chaos-mesh/pull/603) 
+    * [Merge] Fix missing Error check in e2e test [#585](https://github.com/pingcap/chaos-mesh/pull/585)
+
+*   Others
+    * [Merge] Bump golang version to latest [#600](https://github.com/pingcap/chaos-mesh/pull/600)
+    * [Merge] Add ingress for dashboard [#601](https://github.com/pingcap/chaos-mesh/pull/601)
+    * [Merge] Update e2e test util to kubetest [#587](https://github.com/pingcap/chaos-mesh/pull/587)
+    * [Merge] Add documentation to the new IOChaos template mechanism [#545](https://github.com/pingcap/chaos-mesh/pull/545)
+    * [Merge] Fix typo in doc [#605](https://github.com/pingcap/chaos-mesh/pull/605) 
+    * [Merge] Update make ensure-all in development doc [#607](https://github.com/pingcap/chaos-mesh/pull/607)
+    * [Merge] Remove the useless image [#624](https://github.com/pingcap/chaos-mesh/pull/624)
+    * [Merge] Update reademe and logo [#622](https://github.com/pingcap/chaos-mesh/pull/622)
+    * [Merge] Add website of Chaos Mesh( https://chaos-mesh.org) [#604](https://github.com/pingcap/chaos-mesh/pull/604) [#616](https://github.com/pingcap/chaos-mesh/pull/616)  
+
 ## Weekly Update (June,1 - June,7)
 
 *   **Enhancements** 
