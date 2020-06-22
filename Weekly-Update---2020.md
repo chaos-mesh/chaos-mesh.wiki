@@ -1,3 +1,22 @@
+## Weekly Update (June,15 - June,21)
+
+*   **Enhancements**
+    * [Merge] Add UID in events and archive_experiments [#623](https://github.com/pingcap/chaos-mesh/pull/623)
+    * [Merge] Store duration field to event table [#592](https://github.com/pingcap/chaos-mesh/pull/592) 
+    * [Merge] Add common/labels API [#630](https://github.com/pingcap/chaos-mesh/pull/630) 
+    * [Merge] Add waiting phase [#638](https://github.com/pingcap/chaos-mesh/pull/638)
+    * [Merge] Add the fallback page and support single page application [#640](https://github.com/pingcap/chaos-mesh/pull/640)
+
+*   **Bugfixes**
+    * [Merge] Fix dashboard’s env update on helm upgrade [#626](https://github.com/pingcap/chaos-mesh/pull/626)
+    * [Merge] Fix typo and format pr template [#617](https://github.com/pingcap/chaos-mesh/pull/617) 
+
+*   Others
+    * [Merge] Update README, logo and make clean [#622](https://github.com/pingcap/chaos-mesh/pull/622) [#624](https://github.com/pingcap/chaos-mesh/pull/624)
+    * [Merge] Add a flag to install dependencies only [#631](https://github.com/pingcap/chaos-mesh/pull/631)
+    * [Merge] Add contributing guidelines [#632](https://github.com/pingcap/chaos-mesh/pull/632)
+    * [Merge] Update dashboard document [#633](https://github.com/pingcap/chaos-mesh/pull/633)
+
 ## Weekly Update (June,8 - June,14) 
 
 *   **Enhancements** 
