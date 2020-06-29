@@ -1,3 +1,19 @@
+## Weekly Update (June,22 - June,28) 
+
+*   **Enhancements** 
+    * [Merge] Add events page [#628](https://github.com/pingcap/chaos-mesh/pull/628) 
+    * [Merge] Add annotations and labels API [#634](https://github.com/pingcap/chaos-mesh/pull/634)
+    * [Merge] Support listing events by UID [#629](https://github.com/pingcap/chaos-mesh/pull/629) 
+    * [Merge] Unified configuration for chaos controller [#613](https://github.com/pingcap/chaos-mesh/pull/613)
+
+*   **Bugfixes**
+    * [Merge] Fix swagger params missing [#647](https://github.com/pingcap/chaos-mesh/pull/647) 
+    * [Merge] Fix chaos-dashboard panic [#655](https://github.com/pingcap/chaos-mesh/pull/655)
+
+*   Others
+    * [Merge] Add code of conduct [#653](https://github.com/pingcap/chaos-mesh/pull/653) 
+    * [Merge] Update documentation [#654](https://github.com/pingcap/chaos-mesh/pull/654) 
+
 ## Weekly Update (June,15 - June,21)
 
 *   **Enhancements**
