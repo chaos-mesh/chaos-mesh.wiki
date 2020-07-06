@@ -1,3 +1,19 @@
+## Weekly Update (June,29 - July,5)
+*   **Enhancements** 
+    * [Merge] Improve the experiment page and init archives page [#665](https://github.com/pingcap/chaos-mesh/pull/665)  
+    * [Merge] Get the detail of archive experiments API [#660](https://github.com/pingcap/chaos-mesh/pull/660) 
+    * [Merge] Add a new http fileserver support to support fallback [#656](https://github.com/pingcap/chaos-mesh/pull/656) 
+    * [Merge] Support setting protected namespace [#661](https://github.com/pingcap/chaos-mesh/pull/661) 
+    * [Merge] Add grace period for pod kill chaos [#663](https://github.com/pingcap/chaos-mesh/pull/663) 
+
+*   **Bugfixes**
+    * [Merge] Fix chaos-dashboard panic [#655](https://github.com/pingcap/chaos-mesh/pull/655)
+    * [Merge] Fix: relative path’s problem when first rendering [#675](https://github.com/pingcap/chaos-mesh/pull/675) 
+
+*   Others 
+    * [Merge] Support using hostNetwork when deploying chaos-daemon [#639](https://github.com/pingcap/chaos-mesh/pull/639) 
+    * [Merge] Improve documents [#670](https://github.com/pingcap/chaos-mesh/pull/670) [#659](https://github.com/pingcap/chaos-mesh/pull/659) [#658](https://github.com/pingcap/chaos-mesh/pull/658)
+
 ## Weekly Update (June,22 - June,28) 
 
 *   **Enhancements** 
