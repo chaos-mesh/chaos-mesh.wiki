@@ -1,4 +1,4 @@
-## Weekly Update (June,29 - July,5)
+## Weekly Update (July,6 - July,12)
 *   **Enhancements** 
     * [Merge] Add force delete API [#673](https://github.com/pingcap/chaos-mesh/pull/673)
     * [Merge] Store experiment when it was created [#662](https://github.com/pingcap/chaos-mesh/pull/662)
