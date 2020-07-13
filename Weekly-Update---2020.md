@@ -1,5 +1,16 @@
 ## Weekly Update (June,29 - July,5)
 *   **Enhancements** 
+    * [Merge] Add force delete API [#673](https://github.com/pingcap/chaos-mesh/pull/673)
+    * [Merge] Store experiment when it was created [#662](https://github.com/pingcap/chaos-mesh/pull/662)
+
+*   Others
+    * [Merge] Add a document to describe how to define experiment scope [#678](https://github.com/pingcap/chaos-mesh/pull/678)
+    * [Merge] Add a document to show how to simulate multi-data center scenarios [#674](https://github.com/pingcap/chaos-mesh/pull/674)
+    * [Merge] Fix document links [#681](https://github.com/pingcap/chaos-mesh/pull/681)
+
+
+## Weekly Update (June,29 - July,5)
+*   **Enhancements** 
     * [Merge] Improve the experiment page and init archives page [#665](https://github.com/pingcap/chaos-mesh/pull/665)  
     * [Merge] Get the detail of archive experiments API [#660](https://github.com/pingcap/chaos-mesh/pull/660) 
     * [Merge] Add a new http fileserver support to support fallback [#656](https://github.com/pingcap/chaos-mesh/pull/656) 
