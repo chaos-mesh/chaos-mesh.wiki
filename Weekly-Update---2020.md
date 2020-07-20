@@ -1,3 +1,23 @@
+## Weekly Update (July,13 - July,19)
+*   **Enhancements** 
+    * [Merge] Support external target for partition and netem chaos [#680](https://github.com/pingcap/chaos-mesh/pull/680)
+    * [Merge] Add stress-ng to target pid namespace [#685](https://github.com/pingcap/chaos-mesh/pull/685)
+    * [Merge] Support node selector [#614](https://github.com/pingcap/chaos-mesh/pull/614)
+    * [Merge] NetworkChaos on all address of DNS lookup result [#693](https://github.com/pingcap/chaos-mesh/pull/693)
+    * [Merge] Update api/events and add filter API [#672](https://github.com/pingcap/chaos-mesh/pull/672) 
+    * [Merge] Support create IOChaos/KernelChaos/TimeChaos experiment by UI [#679](https://github.com/pingcap/chaos-mesh/pull/679)
+
+*   **Bugfixes**
+    * [Merge] Add target kind in experiments/detail [#703](https://github.com/pingcap/chaos-mesh/pull/703)
+    * [Merge] Fix gin dependencies [#698](https://github.com/pingcap/chaos-mesh/pull/698)
+    * [Merge] Fix CRD and chaosfs-sidecar URL [#697](https://github.com/pingcap/chaos-mesh/pull/697)
+    * [Merge] Fix kubetest2 download link [#701](https://github.com/pingcap/chaos-mesh/pull/701)
+
+*   Others
+    * [Merge] Change PingCAP org to chaos mesh org [#706](https://github.com/pingcap/chaos-mesh/pull/706)
+    * [Merge] Change Copyright holders to chaos mesh authors [#708](https://github.com/pingcap/chaos-mesh/pull/708)
+    * [Merge] Add LF/CNCF Footer [#715](https://github.com/pingcap/chaos-mesh/pull/715)
+
 ## Weekly Update (July,6 - July,12)
 *   **Enhancements** 
     * [Merge] Add force delete API [#673](https://github.com/pingcap/chaos-mesh/pull/673)
