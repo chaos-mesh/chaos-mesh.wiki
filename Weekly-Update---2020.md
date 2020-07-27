@@ -1,3 +1,19 @@
+## Weekly Update (July,20 - July,26)
+*   **Enhancements**
+    * [Merge] Update overview and experiment relates pages [#712](https://github.com/pingcap/chaos-mesh/pull/712)
+    * [Merge] Support filter events by pod name [#725](https://github.com/pingcap/chaos-mesh/pull/725)
+
+*   **Bugfixes**
+    * [Merge] Update some experiments related APIs [#713](https://github.com/pingcap/chaos-mesh/pull/713)
+    * [Merge] Unify the capitalization in “experiments/state” with the “experiments” interface [#720](https://github.com/pingcap/chaos-mesh/pull/720)
+    * [Merge] Omit empty fields in /experiments/detail [#700](https://github.com/pingcap/chaos-mesh/pull/700)
+    * [Merge] Chaos-daemon: fix the bug of goroutine leak [#722](https://github.com/pingcap/chaos-mesh/pull/722) 
+    * [Merge] Fix version script [#728](https://github.com/pingcap/chaos-mesh/pull/728)
+
+*   Others
+    * [Merge] Update project code of conduct [#717](https://github.com/pingcap/chaos-mesh/pull/717)
+    * [Merge] Update document #719 #730 [#732](https://github.com/pingcap/chaos-mesh/pull/732) 
+
 ## Weekly Update (July,13 - July,19)
 *   **Enhancements** 
     * [Merge] Support external target for partition and netem chaos [#680](https://github.com/pingcap/chaos-mesh/pull/680)
