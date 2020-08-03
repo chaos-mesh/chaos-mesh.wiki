@@ -1,3 +1,21 @@
+## Weekly Update (July,27 - Aug,02)
+*   **Enhancements**
+    * [Merge] Support container-wise stress injection [#759](https://github.com/pingcap/chaos-mesh/pull/759) 
+    * [Merge] Refine website [#740](https://github.com/pingcap/chaos-mesh/pull/740)
+
+*   **Bugfixes**
+    * [Merge] Bug fix for selectPods [#733](https://github.com/pingcap/chaos-mesh/pull/733)
+    * [Merge] Update pkg/apiserver/archive/experiment.go [#754](https://github.com/pingcap/chaos-mesh/pull/754)
+    * [Merge] Add limit in api/events [#742](https://github.com/pingcap/chaos-mesh/pull/742)
+    * [Merge] Fix: api compatibility of dashboard [#752](https://github.com/pingcap/chaos-mesh/pull/752)
+    * [Merge] Fix: remove unused stressor in StressChaos [#753](https://github.com/pingcap/chaos-mesh/pull/753)
+    * [Merge] Update experiment and some other little features [#758](https://github.com/pingcap/chaos-mesh/pull/758)
+
+*   Others
+    * [Merge] Update website [#747](https://github.com/pingcap/chaos-mesh/pull/747) [#760](https://github.com/pingcap/chaos-mesh/pull/760) [#744](https://github.com/pingcap/chaos-mesh/pull/744) [#751](https://github.com/pingcap/chaos-mesh/pull/751)
+    * [Merge] Update documents [#741](https://github.com/pingcap/chaos-mesh/pull/741) [#716](https://github.com/pingcap/chaos-mesh/pull/716)
+    * [Merge] Public a blog to announce chaos mesh as a CNCF sandbox project [#750](https://github.com/pingcap/chaos-mesh/pull/750)
+
 ## Weekly Update (July,20 - July,26)
 *   **Enhancements**
     * [Merge] Update overview and experiment relates pages [#712](https://github.com/pingcap/chaos-mesh/pull/712)
