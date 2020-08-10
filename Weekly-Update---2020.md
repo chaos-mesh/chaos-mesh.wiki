@@ -1,3 +1,25 @@
+## Weekly Update (Aug,03 - Aug,09)
+*   **Enhancements**
+    * [Merge] Support selecting pods in new experiment scope [#767](https://github.com/pingcap/chaos-mesh/pull/767)
+    * [Merge] Add archive report page [#783](https://github.com/pingcap/chaos-mesh/pull/783)
+
+*   **Bugfixes**
+    * [Merge] Fix bugs in network chaos and enrich e2e case [#778](https://github.com/pingcap/chaos-mesh/pull/778)
+    * [Merge] Pause before setting cgroup (in stress chaos) [#779](https://github.com/pingcap/chaos-mesh/pull/779)
+    * [Merge] Fix usage of pods preview #785
+    * [Merge] Add timezone for dashboard and fix PVC in dashboard [#733](https://github.com/pingcap/chaos-mesh/pull/733)
+    * [Merge] Add Selector.Pods in exp/detail [#766](https://github.com/pingcap/chaos-mesh/pull/766)
+    * [Merge] Fix some minor problems [#786](https://github.com/pingcap/chaos-mesh/pull/786)
+    * [Merge] Add UI and Swagger files into Dockerfile [#774](https://github.com/pingcap/chaos-mesh/pull/774)
+    * [Merge] Fix build information when to build the binary in docker [#782](https://github.com/pingcap/chaos-mesh/pull/782)
+
+*   Others
+    * [Merge] Add v2.0 Roadmap [#777](https://github.com/pingcap/chaos-mesh/pull/777)
+    * [Merge] Update document [#699](https://github.com/pingcap/chaos-mesh/pull/699) [#780](https://github.com/pingcap/chaos-mesh/pull/780) [#787](https://github.com/pingcap/chaos-mesh/pull/787)
+    * [Merge] Refine build system [#768](https://github.com/pingcap/chaos-mesh/pull/768)
+    * [Merge] Update website #765 [#787](https://github.com/pingcap/chaos-mesh/pull/787)
+    * [Merge] Add Github and doc links in dashboard [#790](790)
+
 ## Weekly Update (July,27 - Aug,02)
 *   **Enhancements**
     * [Merge] Support container-wise stress injection [#759](https://github.com/pingcap/chaos-mesh/pull/759) 
