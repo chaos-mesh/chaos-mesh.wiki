@@ -1,3 +1,17 @@
+## Weekly Update (Aug,10 - Aug,16)
+*   **Enhancements**
+    * [Merge] Use bigheap to inject heap stress [#776](https://github.com/pingcap/chaos-mesh/pull/776)
+    * [Merge] Add container name field in StressChaos [#794](https://github.com/pingcap/chaos-mesh/pull/794)
+
+*   **Bugfixes**
+    * [Merge] Check nil pointers before “updateOrCreateEvent” [#808](https://github.com/pingcap/chaos-mesh/pull/808)
+    * [Merge] Pass correct value to scope mode fixed [#814](https://github.com/pingcap/chaos-mesh/pull/814)
+    * [Merge] Correct update peration in updating StressChaos action [#815](https://github.com/pingcap/chaos-mesh/pull/815)
+
+*   Others
+    * [Merge] Add GitHub action to upload install script and crd files [#796](https://github.com/pingcap/chaos-mesh/pull/796) [#806](https://github.com/pingcap/chaos-mesh/pull/806)
+    * [Merge] Publish “Building an Automated Testing Framework Based on Chaos Mesh and Argo” blog [#817](https://github.com/pingcap/chaos-mesh/pull/817) [#818](https://github.com/pingcap/chaos-mesh/pull/818)
+
 ## Weekly Update (Aug,03 - Aug,09)
 *   **Enhancements**
     * [Merge] Support selecting pods in new experiment scope [#767](https://github.com/pingcap/chaos-mesh/pull/767)
