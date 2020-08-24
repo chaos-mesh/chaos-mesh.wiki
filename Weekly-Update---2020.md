@@ -1,3 +1,19 @@
+## Weekly Update (Aug,17 - Aug,23)
+*   **Enhancements**
+    * [Merge] Support multiple network chaos [#788](https://github.com/pingcap/chaos-mesh/pull/788)
+
+*   **Bugfixes**
+    * [Merge] Check the fields when create or update an experiment [#820](https://github.com/pingcap/chaos-mesh/pull/820)
+    * [Merge] Fix: pass the correct value to scope mode fixed [#814](https://github.com/pingcap/chaos-mesh/pull/814)
+    * [Merge] Fix: correct update operation in updating stressChaos action [#815](https://github.com/pingcap/chaos-mesh/pull/815)
+    * [Merge] Add new experiment from validation [#819](https://github.com/pingcap/chaos-mesh/pull/819)
+    * [Merge] Fix experiment status empty error in experiments page [#828](https://github.com/pingcap/chaos-mesh/pull/828)
+
+*   Others
+    * [Merge] Add a new document to introduce Chaos Dashboard [#830](https://github.com/pingcap/chaos-mesh/pull/830)
+    * [Merge] Update documentation and scripts [#827](https://github.com/pingcap/chaos-mesh/pull/817) [#807](https://github.com/pingcap/chaos-mesh/pull/807) [#813](https://github.com/pingcap/chaos-mesh/pull/813)
+    * [Merge] Publish “Building an Automated Testing Framework Based on Chaos Mesh and Argo” blog [#817](https://github.com/pingcap/chaos-mesh/pull/817) [#818](https://github.com/pingcap/chaos-mesh/pull/818)
+
 ## Weekly Update (Aug,10 - Aug,16)
 *   **Enhancements**
     * [Merge] Use bigheap to inject heap stress [#776](https://github.com/pingcap/chaos-mesh/pull/776)
