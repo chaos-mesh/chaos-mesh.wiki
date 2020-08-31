@@ -1,3 +1,11 @@
+## Weekly Update (Aug,24 - Aug,30)
+*   **Bugfixes**
+    * [Merge] Refine the subprocess management [#838](https://github.com/pingcap/chaos-mesh/pull/838)
+    * [Merge] Fix corrupted writing in StressChaos [#853](https://github.com/pingcap/chaos-mesh/pull/853)
+    * [Merge] Always recreate controller-manager when upgrading through helm [#851](https://github.com/pingcap/chaos-mesh/pull/851) 
+    * [Merge] Fix stressChaos empty container name [#846](https://github.com/pingcap/chaos-mesh/pull/846)
+    * [Merge] Fix some install script and makefile bugs [#843](https://github.com/pingcap/chaos-mesh/pull/843) [#842](https://github.com/pingcap/chaos-mesh/pull/842) [#840](https://github.com/pingcap/chaos-mesh/pull/840)
+
 ## Weekly Update (Aug,17 - Aug,23)
 *   **Enhancements**
     * [Merge] Support multiple network chaos [#788](https://github.com/pingcap/chaos-mesh/pull/788)
