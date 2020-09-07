@@ -1,3 +1,14 @@
+## Weekly Update (Aug,31 - Sep,06)
+*   **Enhancements**
+    * [Merge] Add UUID suffix at load experiments [#866](https://github.com/pingcap/chaos-mesh/pull/866)
+    * [Merge] Enhance dashboard details [#862](https://github.com/pingcap/chaos-mesh/pull/862)
+
+*   **Bugfixes**
+    * [Merge] Fix logic error in building TC command arguments [#865](https://github.com/pingcap/chaos-mesh/pull/865)
+
+*   Others
+    * [Merge] Using latest tag instead of v.xx tag when installing Chaos Mesh by master branch [#868](https://github.com/pingcap/chaos-mesh/pull/868)
+
 ## Weekly Update (Aug,24 - Aug,30)
 *   **Bugfixes**
     * [Merge] Refine the subprocess management [#838](https://github.com/pingcap/chaos-mesh/pull/838)
