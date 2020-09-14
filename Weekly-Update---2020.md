@@ -1,3 +1,19 @@
+## Weekly Update (Sep,07 - Sep,13)
+*   **Enhancements**
+    * [Merge] Implement the HTTPChaos crd API [#871](https://github.com/pingcap/chaos-mesh/pull/871)
+
+*   **Bugfixes**
+    * [Merge] Add client.Reader in Reconciler to fix fieldSelector [#892](https://github.com/pingcap/chaos-mesh/pull/892) [#894](https://github.com/pingcap/chaos-mesh/pull/894)
+    * [Merge] Fix the selectors problem in new experiments scope [#881](https://github.com/pingcap/chaos-mesh/pull/881) 
+    * [Merge] Fix go.mod file [#876](https://github.com/pingcap/chaos-mesh/pull/876) 
+
+*   Others
+    * [Merge] Refactor: entrance of dashboard-server [#864](https://github.com/pingcap/chaos-mesh/pull/864)
+    * [Merge] Add “hostNetwork” option for controller-manager and update doc [#874](https://github.com/pingcap/chaos-mesh/pull/874)
+    * [Merge] Upgrade docusarrus and fix doc version [#873](https://github.com/pingcap/chaos-mesh/pull/873) [#883](https://github.com/pingcap/chaos-mesh/pull/883)
+    * [Merge] Update the link of the slack channel and GitHub address [#887](https://github.com/pingcap/chaos-mesh/pull/887)
+    * [Merge] Update document [#877](https://github.com/pingcap/chaos-mesh/pull/877) [#875](https://github.com/pingcap/chaos-mesh/pull/875)
+
 ## Weekly Update (Aug,31 - Sep,06)
 *   **Enhancements**
     * [Merge] Add UUID suffix at load experiments [#866](https://github.com/pingcap/chaos-mesh/pull/866)
