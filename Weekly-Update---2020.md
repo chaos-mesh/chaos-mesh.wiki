@@ -1,3 +1,12 @@
+## Weekly Update (Sep,14 - Sep,20)
+*   **Bugfixes**
+    * [Merge] Fix invalid usage of cgo/unsafe pointer in TimeChaos [#904](https://github.com/pingcap/chaos-mesh/pull/904)
+
+*   Others
+    * [Merge] Add a command to check the install script and use it in CI [#915](https://github.com/pingcap/chaos-mesh/pull/915) 
+    * [Merge] Make restart watcher log level down to info [#914](https://github.com/pingcap/chaos-mesh/pull/914) 
+    * [Merge] Add the Katacoda tutorial on Chaos Mesh website [#926](https://github.com/pingcap/chaos-mesh/pull/926)
+
 ## Weekly Update (Sep,07 - Sep,13)
 *   **Enhancements**
     * [Merge] Implement the HTTPChaos crd API [#871](https://github.com/pingcap/chaos-mesh/pull/871)
