@@ -1,3 +1,24 @@
+## Weekly Update (Sep,21 - Sep,27) 
+*   **Enhancements**
+    * [Merge] Record the error information on the Chaos object [#922](https://github.com/pingcap/chaos-mesh/pull/922)
+    * [Merge] Support namespace scoped chaos [#872](https://github.com/pingcap/chaos-mesh/pull/872)
+    * [Merge] Support i18n and dark mode [#898](https://github.com/pingcap/chaos-mesh/pull/898)
+    * [Merge] Refactor the API and controller of IoChaos [#826](https://github.com/pingcap/chaos-mesh/pull/826)
+    * [Merge] Add pod status in IoChaos [#857](https://github.com/pingcap/chaos-mesh/pull/857) 
+
+*   **Bugfixes**
+    * [Merge] Fix the bug caused by the empty target mode [#906](https://github.com/pingcap/chaos-mesh/pull/906)
+    * [Merge] Fix incomplete experiments caused by the restart of Chaos Dashboard [#928](https://github.com/pingcap/chaos-mesh/pull/928)
+    * [Merge] Fix the abnormal error when deleting chaos object [#942](https://github.com/pingcap/chaos-mesh/pull/942)
+    * [Merge] Fix the error in retrying failed NetworkChaos [#949](https://github.com/pingcap/chaos-mesh/pull/949) 
+    * [Merge] Fix some little bugs on Chaos Dashboard [#960](https://github.com/pingcap/chaos-mesh/pull/960) [#968](https://github.com/pingcap/chaos-mesh/pull/968)
+    * [Merge] Fix multiple events have been recorded [#972](https://github.com/pingcap/chaos-mesh/pull/972)
+
+*   Others
+    * [Merge] Refine not found error log when deleting chaos [#943](https://github.com/pingcap/chaos-mesh/pull/943)
+    * [Merge] Update Github action [#936](https://github.com/pingcap/chaos-mesh/pull/936) 
+    * [Merge] Add a flag to control the version of Chaos Mesh in install.sh [#969](https://github.com/pingcap/chaos-mesh/pull/969)
+
 ## Weekly Update (Sep,14 - Sep,20)
 *   **Bugfixes**
     * [Merge] Fix invalid usage of cgo/unsafe pointer in TimeChaos [#904](https://github.com/pingcap/chaos-mesh/pull/904)
