@@ -1,3 +1,14 @@
+## Weekly Update (Sep,22 - Oct,04)
+
+*   **Bugfixes**
+
+    * [Merge] Add a check to avoid injectin NetworkChaos on a pod with `hostNetwork:true` [#991](https://github.com/chaos-mesh/chaos-mesh/pull/991) 
+
+*   Others
+
+    * [Merge] Add markdown link checker in CI [#987](https://github.com/chaos-mesh/chaos-mesh/pull/987)
+    * [Merge] Add default DOCKER_REGISTRY for Makefile [#995](https://github.com/chaos-mesh/chaos-mesh/pull/995)
+
 ## Weekly Update (Sep,21 - Sep,27) 
 *   **Enhancements**
     * [Merge] Record the error information on the Chaos object [#922](https://github.com/pingcap/chaos-mesh/pull/922)
