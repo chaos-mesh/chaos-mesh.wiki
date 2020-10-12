@@ -1,3 +1,14 @@
+## Weekly Update (Oct,05 - Oct,11)
+
+*   **Enhancements** 
+    * [Merge] Add host-network flag in `install.sh` [#954](https://github.com/chaos-mesh/chaos-mesh/pull/954)
+
+*   **Bugfixes**
+    * [Merge] Fix install shell bug [#1028](https://github.com/chaos-mesh/chaos-mesh/pull/1028)
+
+*   Others
+    * [Merge] Update documents and website [#1022](https://github.com/chaos-mesh/chaos-mesh/pull/1022) [#1021](https://github.com/chaos-mesh/chaos-mesh/pull/1021) [#1019](https://github.com/chaos-mesh/chaos-mesh/pull/1019)
+
 ## Weekly Update (Sep,22 - Oct,04)
 
 *   **Bugfixes**
