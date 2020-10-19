@@ -1,3 +1,19 @@
+## Weekly Update (Oct,12 - Oct,18)
+
+*   **Enhancements** 
+    * [Merge] Add a new CRD DNS chaos, and implement this CRD's API [#935](https://github.com/chaos-mesh/chaos-mesh/pull/935)
+
+*   **Bugfixes** 
+    * [Merge] NetworkChaos: use iptables to classify packets [#1031](https://github.com/chaos-mesh/chaos-mesh/pull/1031)
+    * [Merge] Fix: key identity problem [#1040](https://github.com/chaos-mesh/chaos-mesh/pull/1040)
+
+*   Others
+    * [Merge] Add host-network flag in install.sh [#954](https://github.com/chaos-mesh/chaos-mesh/pull/954) [#1028](https://github.com/chaos-mesh/chaos-mesh/pull/1028)
+    * [Merge] Start local docker registry for building kind cluster if it doesn’t exist [#996](https://github.com/chaos-mesh/chaos-mesh/pull/996)
+    * [Merge] Encapsulate controllers [#940](https://github.com/chaos-mesh/chaos-mesh/pull/940)
+    * [Merge] Add error message in detail page [#1046](https://github.com/chaos-mesh/chaos-mesh/pull/1046)
+    * [Merge] Add an action for integration test [#1030](https://github.com/chaos-mesh/chaos-mesh/pull/1030)
+
 ## Weekly Update (Oct,05 - Oct,11)
 
 *   **Enhancements** 
