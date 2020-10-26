@@ -1,3 +1,15 @@
+## Weekly Update (Oct,19 - Oct,25) 
+*   **Bugfixes**
+    * [Merge] Import more db drivers to fix the issue that MySQL can’t be used db store [#1075](https://github.com/chaos-mesh/chaos-mesh/pull/1075) 
+    * [Merge] Chaos Dashboard: fix missing partition action [#1062](https://github.com/chaos-mesh/chaos-mesh/pull/1062)
+
+*   Others
+    * [Merge] Optimize local development install script [#1026](https://github.com/chaos-mesh/chaos-mesh/pull/1026) 
+    * [Merge] Transfer website to a single repo [#1089](https://github.com/chaos-mesh/chaos-mesh/pull/1089)
+    * [Merge] Show adoptions on chaos mesh website [#1084](https://github.com/chaos-mesh/chaos-mesh/pull/1084) 
+    * [Merge] Add pprof register and config option for chaos dashboard [#1071](https://github.com/chaos-mesh/chaos-mesh/pull/1071) 
+    * [Merge] Update  documents and readme  [#1061](https://github.com/chaos-mesh/chaos-mesh/pull/1061) [#1055](https://github.com/chaos-mesh/chaos-mesh/pull/1055) [#1066](https://github.com/chaos-mesh/chaos-mesh/pull/1066) [#1088](https://github.com/chaos-mesh/chaos-mesh/pull/1088) [#1090](https://github.com/chaos-mesh/chaos-mesh/pull/1090)
+
 ## Weekly Update (Oct,12 - Oct,18)
 
 *   **Enhancements** 
