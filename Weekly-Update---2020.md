@@ -1,3 +1,14 @@
+## Weekly Update (Oct,26 - Nov,01) 
+
+*   **Enhancements** 
+    * [Merge] Use YAML format as experiment description [#1029](https://github.com/chaos-mesh/chaos-mesh/pull/1029)
+    * [Merge] Add global search for events, experiments, and archives [#1034](https://github.com/chaos-mesh/chaos-mesh/pull/1034)
+
+*   **Bugfixes**
+    * [Merge] Update API response and add the response to POST/PUT request [#1106](https://github.com/chaos-mesh/chaos-mesh/pull/1106) 
+    * [Merge] Fix error handling in chaos-dashboard to avoid panic [#1103](https://github.com/chaos-mesh/chaos-mesh/pull/1103)
+    * [Merge] Fix dashboard crash due to “reflect.IsZero” [#1097](https://github.com/chaos-mesh/chaos-mesh/pull/1097)
+
 ## Weekly Update (Oct,19 - Oct,25) 
 *   **Bugfixes**
     * [Merge] Import more db drivers to fix the issue that MySQL can’t be used db store [#1075](https://github.com/chaos-mesh/chaos-mesh/pull/1075) 
