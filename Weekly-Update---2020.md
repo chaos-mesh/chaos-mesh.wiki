@@ -1,3 +1,17 @@
+## Weekly Update (Nov,02 - Nov,08)
+
+*   **Enhancements** 
+    * [Merge] Chaos Dashboard: compliable with namespace scoped mode [#1110](https://github.com/chaos-mesh/chaos-mesh/pull/1110)
+    * [Merge] Implementation of the DNS chaos [#1039](https://github.com/chaos-mesh/chaos-mesh/pull/1039)
+
+*   **Bugfixes**
+    * [Merge] Upgrade toda to 0.1.8 [#1104](https://github.com/chaos-mesh/chaos-mesh/pull/1104)
+    * [Merge] Remove privileged and add some capabilities [#1109](https://github.com/chaos-mesh/chaos-mesh/pull/1109)
+    * [Merge] Fix build on darwin [#1129](https://github.com/chaos-mesh/chaos-mesh/pull/1129)
+    * [Merge] Fix the call order in pkg/fusedev [#1148](https://github.com/chaos-mesh/chaos-mesh/pull/1148)
+    * [Merge] Fix: event detail doesn't update [#1142](https://github.com/chaos-mesh/chaos-mesh/pull/1142)
+    * [Merge] Fix: missing experiment status used in dashboard [#1144](https://github.com/chaos-mesh/chaos-mesh/pull/1144)
+
 ## Weekly Update (Oct,26 - Nov,01) 
 
 *   **Enhancements** 
