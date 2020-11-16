@@ -1,3 +1,21 @@
+## Weekly Update (Nov,09 - Nov,15)
+
+*   **Enhancements** 
+    * [Merge] Support container specified iochaos [#1159](https://github.com/chaos-mesh/chaos-mesh/pull/1159)
+    * [Merge] Refactor new experiment for follow-up development [#1113](https://github.com/chaos-mesh/chaos-mesh/pull/1113)
+    * [Merge] Add networkchaos external targets in dashboard [#1168](https://github.com/chaos-mesh/chaos-mesh/pull/1168)
+
+*   **Bugfixes**
+    * [Merge]  Fix duplicate package names [#1164](https://github.com/chaos-mesh/chaos-mesh/pull/1164)
+    * [Merge] Fix swagger API [#1161](https://github.com/chaos-mesh/chaos-mesh/pull/1161)
+    * [Merge] Fix missing experiment status [#1144](https://github.com/chaos-mesh/chaos-mesh/pull/1144)
+    * [Merge] fix: scope and scheduler bugs [#1166](https://github.com/chaos-mesh/chaos-mesh/pull/1166)
+
+*   Others
+    * [Merge] Separate common helpers and add mix delay/partition chaos test [#1069](https://github.com/chaos-mesh/chaos-mesh/pull/1069) 
+    * [Merge] Support getting event API [#1162](https://github.com/chaos-mesh/chaos-mesh/pull/1162) 
+    * [Merge] Refine e2e tests [#1140](https://github.com/chaos-mesh/chaos-mesh/pull/1140)
+
 ## Weekly Update (Nov,02 - Nov,08)
 
 *   **Enhancements** 
