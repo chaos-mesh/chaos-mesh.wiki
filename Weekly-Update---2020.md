@@ -1,3 +1,18 @@
+## Weekly Update (Nov,16 - Nov,22)
+
+*   **Enhancements** 
+    * [Merge] support set protocol for iptables and tc, make it compatible with chaos-daemon [#1179](https://github.com/chaos-mesh/chaos-mesh/pull/1179)  
+
+*   **Bugfixes**
+    * [Merge] Fix some bugs about io operation [#1180](https://github.com/chaos-mesh/chaos-mesh/pull/1180) 
+    * [Merge] Fix validate bugs in api/v1alpha1 pkg [#1176](https://github.com/chaos-mesh/chaos-mesh/pull/1176) 
+    * [Merge] Fix scope and scheduler bugs [#1166](https://github.com/chaos-mesh/chaos-mesh/pull/1166)
+    * [Merge] Fix: fetch pods after namespaces changed [#1178](https://github.com/chaos-mesh/chaos-mesh/pull/1178)
+
+*   Others
+    * [Merge] Clean some Chaos Mesh pkgs and fix some little bugs [#1186](https://github.com/chaos-mesh/chaos-mesh/pull/1186) [#1185](https://github.com/chaos-mesh/chaos-mesh/pull/1185) [#1176](https://github.com/chaos-mesh/chaos-mesh/pull/1176) [#1192](https://github.com/chaos-mesh/chaos-mesh/pull/1192) 
+    * [Merge] Add helm chart options for psp enabled cluster [#1172](https://github.com/chaos-mesh/chaos-mesh/pull/1172) 
+
 ## Weekly Update (Nov,09 - Nov,15)
 
 *   **Enhancements** 
