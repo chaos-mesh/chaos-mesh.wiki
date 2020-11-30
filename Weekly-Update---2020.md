@@ -1,3 +1,18 @@
+## Weekly Update (Nov,23 - Nov,29)
+*   **Enhancements** 
+    * [Merge] Implement the JVM chaos CRD API [#1138](https://github.com/chaos-mesh/chaos-mesh/pull/1138) [#1126](https://github.com/chaos-mesh/chaos-mesh/pull/1126)  
+
+*   **Bugfixes**
+    * [Merge] Fix: init TargetScope to prevent panic [#1210](https://github.com/chaos-mesh/chaos-mesh/pull/1210)
+    * [Merge] Fix: supplement mapstructure renaming [#1212](https://github.com/chaos-mesh/chaos-mesh/pull/1212)
+    * [Merge] Fix: always parse attr when creating IOChaos [#1223](https://github.com/chaos-mesh/chaos-mesh/pull/1223)
+
+*   Others
+    * [Merge] e2e test: add a flag to skip install chaos-mesh [#1213](https://github.com/chaos-mesh/chaos-mesh/pull/1213)
+    * [Merge] Add unit tests for events [#1189](https://github.com/chaos-mesh/chaos-mesh/pull/1189)
+    * [Merge] Add e2e test for DNS chaos [#1139](https://github.com/chaos-mesh/chaos-mesh/pull/1139)
+    * [Merge] Some minor updates [#1198](https://github.com/chaos-mesh/chaos-mesh/pull/1198) [#1199](https://github.com/chaos-mesh/chaos-mesh/pull/1199) [#1196](https://github.com/chaos-mesh/chaos-mesh/pull/1196) 
+
 ## Weekly Update (Nov,16 - Nov,22)
 
 *   **Enhancements** 
