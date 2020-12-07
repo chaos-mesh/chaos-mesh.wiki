@@ -1,3 +1,20 @@
+## Weekly Update (Nov,30 - Dec,06)
+
+*   **Enhancements** 
+    * [Merge] Make network device configuration [#1242](https://github.com/chaos-mesh/chaos-mesh/pull/1242) 
+    * [Merge] Dashboard support token [#1188](https://github.com/chaos-mesh/chaos-mesh/pull/1188) 
+
+*   **Bugfixes**
+    * [Merge] Fix networkchaos/iochaos recover slow [#1215](https://github.com/chaos-mesh/chaos-mesh/pull/1215)
+    * [Merge] Fix chaos-dashboard can’t set an immediate job [#1233](https://github.com/chaos-mesh/chaos-mesh/pull/1233)
+    * [Merge] Fix: clear SearchTrigger keyMap eagerly [#1237](https://github.com/chaos-mesh/chaos-mesh/pull/1237) 
+
+*   Others
+    * [Merge] Connect daemon through endpoint [#1206](https://github.com/chaos-mesh/chaos-mesh/pull/1206)
+    * [Merge] Handling errors returned from setup webhook [#1232](https://github.com/chaos-mesh/chaos-mesh/pull/1232)
+    * [Merge] Expose DaemonServer struct [#1248](https://github.com/chaos-mesh/chaos-mesh/pull/1248)
+    * [Merge] Generate structural schema [#1236](https://github.com/chaos-mesh/chaos-mesh/pull/1236)
+
 ## Weekly Update (Nov,23 - Nov,29)
 *   **Enhancements** 
     * [Merge] Implement the JVM chaos CRD API [#1138](https://github.com/chaos-mesh/chaos-mesh/pull/1138) [#1126](https://github.com/chaos-mesh/chaos-mesh/pull/1126)  
