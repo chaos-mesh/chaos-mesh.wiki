@@ -1,3 +1,16 @@
+## Weekly Update (Dec,07 - Dec,13)
+*   **Enhancements** 
+    * [Merge] Dashboard: support set the config to disable token [#1249](https://github.com/chaos-mesh/chaos-mesh/pull/1249)
+    * [Merge] Add configuring dashboard service type to helm chart [#1042](https://github.com/chaos-mesh/chaos-mesh/pull/1042)  
+
+*   **Bugfixes**
+    * [Merge] Fix: missing append pods in foreach [#1263](https://github.com/chaos-mesh/chaos-mesh/pull/1263)
+    * [Merge] Fix swagger API [#1269](https://github.com/chaos-mesh/chaos-mesh/pull/1269)
+
+*   Others
+    * [Merge] Remove duplicate "GenerateNPods" [#1252](https://github.com/chaos-mesh/chaos-mesh/pull/1252)
+    * [Merge] Enable UI and swagger API in “local_up_chaos_mesh.sh” [#1271](https://github.com/chaos-mesh/chaos-mesh/pull/1271)
+
 ## Weekly Update (Nov,30 - Dec,06)
 
 *   **Enhancements** 
