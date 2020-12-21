@@ -1,3 +1,16 @@
+## Weekly Update (Dec,14 - Dec,20)
+*   **Enhancements**
+    * [Merge] Implement chaosctl tool for print debug info #1074
+    * [Merge] Make selector support expression selectors #1277 
+
+*   **Bugfixes** 
+    * [Merge] Scheduler: fix error `nextRecover shouldn't be later than nextStart` #1284
+    * [Merge] Fix invalid metadata name in helm chart files #1294
+
+*   Others 
+    * [Merge] Improve gitVersion format #1297 
+    * [Merge] Easier twophase controller #1221
+
 ## Weekly Update (Dec,07 - Dec,13)
 *   **Enhancements** 
     * [Merge] Dashboard: support set the config to disable token [#1249](https://github.com/chaos-mesh/chaos-mesh/pull/1249)
