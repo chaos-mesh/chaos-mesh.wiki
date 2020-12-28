@@ -1,15 +1,27 @@
-## Weekly Update (Dec,14 - Dec,20)
+## Weekly Update (Dec,21 - Dec,27)
 *   **Enhancements**
-    * [Merge] Implement chaosctl tool for print debug info #1074
-    * [Merge] Make selector support expression selectors #1277 
+    * [Merge] Chaosdaemon: make more TC filters work [#1309](https://github.com/chaos-mesh/chaos-mesh/pull/1309) [#1325](https://github.com/chaos-mesh/chaos-mesh/pull/1325) 
 
-*   **Bugfixes** 
-    * [Merge] Scheduler: fix error `nextRecover shouldn't be later than nextStart` #1284
-    * [Merge] Fix invalid metadata name in helm chart files #1294
+*   **Bugfixes**
+    * [Merge] E2E: modify stable repo for e2e helm [#1315](https://github.com/chaos-mesh/chaos-mesh/pull/1315)
+    * [Merge] Fix: error keys processing and unset ns selectors [#1323](https://github.com/chaos-mesh/chaos-mesh/pull/1323)
 
 *   Others 
-    * [Merge] Improve gitVersion format #1297 
-    * [Merge] Easier twophase controller #1221
+    * [Merge] Integration test: minor update on delay network [#1312](https://github.com/chaos-mesh/chaos-mesh/pull/1312)
+    * [Merge] Conditional compilation for arm64 [#1311](https://github.com/chaos-mesh/chaos-mesh/pull/1311)
+
+## Weekly Update (Dec,14 - Dec,20)
+*   **Enhancements**
+    * [Merge] Implement chaosctl tool for print debug info [#1074](https://github.com/chaos-mesh/chaos-mesh/pull/1074)
+    * [Merge] Make selector support expression selectors [#1277](https://github.com/chaos-mesh/chaos-mesh/pull/1277) 
+
+*   **Bugfixes** 
+    * [Merge] Scheduler: fix error `nextRecover shouldn't be later than nextStart` [#1284](https://github.com/chaos-mesh/chaos-mesh/pull/1284)
+    * [Merge] Fix invalid metadata name in helm chart files [#1294](https://github.com/chaos-mesh/chaos-mesh/pull/1294)
+
+*   Others 
+    * [Merge] Improve gitVersion format [#1297](https://github.com/chaos-mesh/chaos-mesh/pull/1297) 
+    * [Merge] Easier twophase controller [#1221](https://github.com/chaos-mesh/chaos-mesh/pull/1221)
 
 ## Weekly Update (Dec,07 - Dec,13)
 *   **Enhancements** 
