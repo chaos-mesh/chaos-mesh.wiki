@@ -1,3 +1,12 @@
+## Weekly Update (Dec,28 - 2021,Jan,03) 
+*   **Enhancements**
+    * [Merge] Refactor: dashboard homepage and some visible changes [#1285](https://github.com/chaos-mesh/chaos-mesh/pull/1285)
+    * [Merge] Add authority for archive experiments and events [#1261](https://github.com/chaos-mesh/chaos-mesh/pull/1261) 
+
+*   Others 
+    * [Merge] Chore: update adopters [#1335](https://github.com/chaos-mesh/chaos-mesh/pull/1335)
+    * [Merge] Add qps and burst flag for rest.Config [#1336](https://github.com/chaos-mesh/chaos-mesh/pull/1336)
+
 ## Weekly Update (Dec,21 - Dec,27)
 *   **Enhancements**
     * [Merge] Chaosdaemon: make more TC filters work [#1309](https://github.com/chaos-mesh/chaos-mesh/pull/1309) [#1325](https://github.com/chaos-mesh/chaos-mesh/pull/1325) 
