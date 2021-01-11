@@ -1,0 +1,18 @@
+## Weekly Update (Jan,04 - Jan,10)  
+
+Release [v1.1.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.0) 
+
+*   **Bugfixes**
+    * [Merge] Chown for directory and symlink [#11](https://github.com/chaos-mesh/toda/pull/11) [#1345](https://github.com/chaos-mesh/chaos-mesh/pull/1345) 
+    * [Merge] Fix: client.Get gets empty GVK [#1368](https://github.com/chaos-mesh/chaos-mesh/pull/1368)
+    * [Merge] Fix: some UI bugs [#1369](https://github.com/chaos-mesh/chaos-mesh/pull/1369)
+    * [Merge] Fix IOChaos for old Linux kernel (< 4.7) [#13](https://github.com/chaos-mesh/toda/pull/13) [#1367](https://github.com/chaos-mesh/chaos-mesh/pull/1367)
+    * [Merge] Fix: fail to build image when setting image tag [#1373](https://github.com/chaos-mesh/chaos-mesh/pull/1373) 
+    * [Merge] Fix: fail to get gitVersion and gitCommit [#1377](https://github.com/chaos-mesh/chaos-mesh/pull/1377)
+
+*   Others 
+    * [Merge] faster e2e test [#1300](https://github.com/chaos-mesh/chaos-mesh/pull/1300)
+    * [Merge] test Chaos Mesh on Aliyun ACK  [#1358](https://github.com/chaos-mesh/chaos-mesh/pull/1358) [#1357](https://github.com/chaos-mesh/chaos-mesh/pull/1357) 
+    * [Merge] dashboard: add integration test for authority [#1340](https://github.com/chaos-mesh/chaos-mesh/pull/1340)
+    * [Merge] chore: set ns automatically [#1343](https://github.com/chaos-mesh/chaos-mesh/pull/1343) 
+    * [Merge] Update state bot rules [#1363](https://github.com/chaos-mesh/chaos-mesh/pull/1363)
