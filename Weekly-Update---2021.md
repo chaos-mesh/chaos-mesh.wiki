@@ -1,3 +1,16 @@
+## Weekly Update (Jan,11 - Jan,17) 
+
+*   **Enhancements** 
+    * [Merge] support setting node selector for chaos-daemon in helm chart [#1381](https://github.com/chaos-mesh/chaos-mesh/pull/1381) 
+
+*   **Bugfixes**
+    * [Merge] fix: scope pods' isolation problem [#1386](https://github.com/chaos-mesh/chaos-mesh/pull/1386)
+    * [Merge] fix: missing stressors checking [#1387](https://github.com/chaos-mesh/chaos-mesh/pull/1387)
+    * [Merge] dashboard: set the config for SQLite to avoid error `database is locked` [#1411](https://github.com/chaos-mesh/chaos-mesh/pull/1411)
+
+*   Others 
+    * [Merge] make e2e test more stability [#1355](https://github.com/chaos-mesh/chaos-mesh/pull/1355)  
+
 ## Weekly Update (Jan,04 - Jan,10)  
 
 Release [v1.1.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.0) 
