@@ -1,3 +1,17 @@
+## Weekly Update (Jan,18 - Jan,24)  
+
+Release [v1.1.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.1)  
+
+*   **Bugfixes** 
+    * [Merge] Fix tons of bugs (found by pjdfstest) for IOChaos [#1406](https://github.com/chaos-mesh/chaos-mesh/pull/1406) 
+    * [Merge] Fix: some bug fixes related to the UI [#1430](https://github.com/chaos-mesh/chaos-mesh/pull/1430) 
+    * [Merge] Reset failed message when applying action successfully [#1428](https://github.com/chaos-mesh/chaos-mesh/pull/1428) 
+
+*   Others
+    * [Merge] Perf(UI): reduce bundle size [#1427](https://github.com/chaos-mesh/chaos-mesh/pull/1427) 
+    * [Merge] Chaosctl: cleanup init functions [#1398](https://github.com/chaos-mesh/chaos-mesh/pull/1398)
+    * [Merge] Chaosctl: cleanup magic value [#1425](https://github.com/chaos-mesh/chaos-mesh/pull/1425) 
+
 ## Weekly Update (Jan,11 - Jan,17) 
 
 *   **Enhancements** 
