@@ -1,3 +1,18 @@
+## Weekly Update (Jan,25 - Jan,31)
+*   **Enhancements** 
+    * [Merge] Implement the JVM chaos controller [#1264](https://github.com/chaos-mesh/chaos-mesh/pull/1264) 
+    * [Merge] Support aws-ec2-stop and aws-ebs-detach [#1330](https://github.com/chaos-mesh/chaos-mesh/pull/1330) 
+    * [Merge] Feat: more settings in dashboard [#1449](https://github.com/chaos-mesh/chaos-mesh/pull/1449)
+    * [Merge] Chore: some dashboard updates [#1461](https://github.com/chaos-mesh/chaos-mesh/pull/1461) 
+
+*   **Bugfixes**
+    * [Merge] Serialize ipset operation with the same name [#1448](https://github.com/chaos-mesh/chaos-mesh/pull/1448)
+    * [Merge] Fix yaml generate [#1451](https://github.com/chaos-mesh/chaos-mesh/pull/1451)
+    * [Merge] Fix: unhandled empty value in LabelField [#1468](https://github.com/chaos-mesh/chaos-mesh/pull/1468)  
+
+*   Others  
+    * [Merge] Run chaos-daemon in privileged by default [#1453](https://github.com/chaos-mesh/chaos-mesh/pull/1453)  
+
 ## Weekly Update (Jan,18 - Jan,24)  
 
 Release [v1.1.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.1)  
