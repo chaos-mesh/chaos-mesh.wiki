@@ -1,3 +1,22 @@
+## Weekly Update (Feb,15 - Feb,28) 
+*   **Enhancements** 
+    * [Merge] Workflow: docs, interfaces and serial scheduler [#1418](https://github.com/chaos-mesh/chaos-mesh/pull/1418)
+    * [Merge] Feat: token generator [#1507](https://github.com/chaos-mesh/chaos-mesh/pull/1507)
+    * [Merge] Chore: support dns patterns in UI [#1510](https://github.com/chaos-mesh/chaos-mesh/pull/1510) 
+
+*   **Bugfixes**
+    * [Merge] Use `Last` to get current phase at start time of standard cron [#1286](https://github.com/chaos-mesh/chaos-mesh/pull/1286)
+    * [Merge] NetworkChaos: fix `bth` direction has no effect [#1490](https://github.com/chaos-mesh/chaos-mesh/pull/1490) 
+    * [Merge] Bugfix: use `Last` to get current phase at start time of standard cron [#1286](https://github.com/chaos-mesh/chaos-mesh/pull/1286)  
+
+*   Others
+    * [Merge] AwsChaos: add integration test with localstack [#1477](https://github.com/chaos-mesh/chaos-mesh/pull/1477)
+    * [Merge] DNSChaos: add patterns for match domain name [#1454](https://github.com/chaos-mesh/chaos-mesh/pull/1454) [#43](https://github.com/chaos-mesh/website/pull/43)
+    * [Merge] Add document for offline installation [#33](https://github.com/chaos-mesh/website/pull/33)
+    * [Merge] Appending e2e test cases for issue [1450](https://github.com/chaos-mesh/chaos-mesh/pull/1450) [#1512](https://github.com/chaos-mesh/chaos-mesh/pull/1512)
+    * [Merge] Chore: change stress workers' default value to 0 [#1523](https://github.com/chaos-mesh/chaos-mesh/pull/1523) 
+
+
 ## Weekly Update (Jan,25 - Jan,31)
 *   **Enhancements** 
     * [Merge] Implement the JVM chaos controller [#1264](https://github.com/chaos-mesh/chaos-mesh/pull/1264) 
