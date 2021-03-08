@@ -1,3 +1,8 @@
+## Weekly Update (Mar,01 - Mar,07)
+*   **Enhancements** 
+    * [Merge] use tls mutual authentication for chaos-daemon [#1504](https://github.com/chaos-mesh/chaos-mesh/pull/1504)
+    * [Merge] models and controller of workflow http api [#1527](https://github.com/chaos-mesh/chaos-mesh/pull/1527)
+
 ## Weekly Update (Feb,15 - Feb,28) 
 *   **Enhancements** 
     * [Merge] Workflow: docs, interfaces and serial scheduler [#1418](https://github.com/chaos-mesh/chaos-mesh/pull/1418)
