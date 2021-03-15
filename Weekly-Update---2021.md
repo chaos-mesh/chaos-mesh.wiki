@@ -1,4 +1,19 @@
 ## Weekly Update (Mar,01 - Mar,07)
+*   **Enhancements**  
+    * [Merge] chaosd: support shutdown [#26](https://github.com/chaos-mesh/chaosd/pull/26)
+    * [Merge] Add options to build on arm [#1542](https://github.com/chaos-mesh/chaos-mesh/pull/1542)
+    * [Merge] perf: clearer search [#1546](https://github.com/chaos-mesh/chaos-mesh/pull/1546) 
+
+*   **Bugfixes** 
+    * [Merge] validate the authority of selector in admission webhook [#1535](https://github.com/chaos-mesh/chaos-mesh/pull/1535)
+    * [Merge] Fix meaningless retry operations caused by the updates of status field [#1533](https://github.com/chaos-mesh/chaos-mesh/pull/1533) 
+    * [Merge] Now the LabelField will submit a label automatically when losing the focus on the text field [#1563](https://github.com/chaos-mesh/chaos-mesh/pull/1563)
+
+*   Others 
+    * [Merge] Updated Makefile [#1554](https://github.com/chaos-mesh/chaos-mesh/pull/1554) 
+    * [Merge] chaosd: add test for process attack [#23](https://github.com/chaos-mesh/chaosd/pull/23)
+
+## Weekly Update (Mar,01 - Mar,07)
 *   **Enhancements** 
     * [Merge] use tls mutual authentication for chaos-daemon [#1504](https://github.com/chaos-mesh/chaos-mesh/pull/1504)
     * [Merge] models and controller of workflow http api [#1527](https://github.com/chaos-mesh/chaos-mesh/pull/1527)
