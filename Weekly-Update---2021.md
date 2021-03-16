@@ -1,4 +1,4 @@
-## Weekly Update (Mar,01 - Mar,07)
+## Weekly Update (Mar,08 - Mar,14)
 *   **Enhancements**  
     * [Merge] chaosd: support shutdown [#26](https://github.com/chaos-mesh/chaosd/pull/26)
     * [Merge] Add options to build on arm [#1542](https://github.com/chaos-mesh/chaos-mesh/pull/1542)
