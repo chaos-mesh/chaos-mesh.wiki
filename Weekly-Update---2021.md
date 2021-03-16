@@ -1,4 +1,7 @@
-## Weekly Update (Mar,08 - Mar,14)
+## Weekly Update (Mar,08 - Mar,14) 
+
+Release [v1.1.2](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.2)  
+
 *   **Enhancements**  
     * [Merge] chaosd: support shutdown [#26](https://github.com/chaos-mesh/chaosd/pull/26)
     * [Merge] Add options to build on arm [#1542](https://github.com/chaos-mesh/chaos-mesh/pull/1542)
