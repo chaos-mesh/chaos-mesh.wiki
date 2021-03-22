@@ -1,3 +1,17 @@
+## Weekly Update (Mar,15 - Mar,21) 
+
+*   **Enhancements**  
+    * [Merge] Chaosd support disk fill & add disk (read|write) payload [#30](https://github.com/chaos-mesh/chaosd/pull/30)
+
+*   **Bugfixes**
+    * [Merge] fix panic in state machine when state is unexpected [#1569](https://github.com/chaos-mesh/chaos-mesh/pull/1569) 
+
+*   Others 
+    * [Merge] Chaosd fix unstable stress test [#32](https://github.com/chaos-mesh/chaosd/pull/32)
+    * [Merge] docs: why do we not use argo [#1532](https://github.com/chaos-mesh/chaos-mesh/pull/1532)
+    * [Merge] fix localstack installation in integration tests [#1577](https://github.com/chaos-mesh/chaos-mesh/pull/1577)
+    * [Merge] feat: remove helm v2 tiller and use helm 3.5.3 as default [#1575](https://github.com/chaos-mesh/chaos-mesh/pull/1575)
+
 ## Weekly Update (Mar,08 - Mar,14) 
 
 Release [v1.1.2](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.2)  
