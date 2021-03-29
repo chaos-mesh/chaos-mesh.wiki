@@ -1,3 +1,17 @@
+## Weekly Update (Mar,22 - Mar,28)
+*   **Enhancements**    
+    * [Merge] Chaosd: support recover disk chaos in server mode [#34](https://github.com/chaos-mesh/chaosd/pull/34)  
+
+*   **Bugfixes** 
+    * [Merge] Add retry for experiment update api [#1589](https://github.com/chaos-mesh/chaos-mesh/pull/1589)
+    * [Merge] fix: also set NextRecover with cron expression [#1588](https://github.com/chaos-mesh/chaos-mesh/pull/1588)
+    * [Merge] check the pointer when create an event  [#1592](https://github.com/chaos-mesh/chaos-mesh/pull/1592)
+    * [Merge] resume the chaos that has been paused for a long time [#1591](https://github.com/chaos-mesh/chaos-mesh/pull/1591) 
+
+*   Others 
+    * [Merge] feat: remove helm v2 tiller and use helm 3.5.3 as default [#1575](https://github.com/chaos-mesh/chaos-mesh/pull/1575)
+    * [Merge] support apply http-chaos by yaml | json config file in rs-tproxy [#1](https://github.com/chaos-mesh/rs-tproxy/pull/1)  
+
 ## Weekly Update (Mar,15 - Mar,21) 
 
 *   **Enhancements**  
