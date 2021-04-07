@@ -1,3 +1,14 @@
+## Weekly Update (Mar,28 - Apr,4) 
+*   **Bugfixes**  
+    * [Merge] Fix aws test failure [#1625](https://github.com/chaos-mesh/chaos-mesh/pull/1625)
+    * [Merge] Check restart count for containerkill e2e test [#1617](https://github.com/chaos-mesh/chaos-mesh/pull/1617) 
+
+*   Others  
+    * [Merge] Chore: specify the different test name on github action [#1608](https://github.com/chaos-mesh/chaos-mesh/pull/1608)
+    * [Merge] Add a script to test chaosctl [#1620](https://github.com/chaos-mesh/chaos-mesh/pull/1620)
+    * [Merge] Add e2e test for StressChaos [#1612](https://github.com/chaos-mesh/chaos-mesh/pull/1612)
+    * [Merge] Throw compiling error in make [#1607](https://github.com/chaos-mesh/chaos-mesh/pull/1607) 
+
 ## Weekly Update (Mar,22 - Mar,28)
 *   **Enhancements**    
     * [Merge] Chaosd: support recover disk chaos in server mode [#34](https://github.com/chaos-mesh/chaosd/pull/34)  
