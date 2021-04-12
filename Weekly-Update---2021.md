@@ -1,3 +1,17 @@
+## Weekly Update (Apr,5 - Apr,11)  
+*   **Enhancements** 
+    * [Merge] Support chaosctl tls connection [#1599](https://github.com/chaos-mesh/chaos-mesh/pull/1599)   
+    * [Merge] Apply multi type of chaos nodes with code generation [#1621](https://github.com/chaos-mesh/chaos-mesh/pull/1621) 
+
+*   **Bugfixes**  
+    * [Merge] Fix: token name duplicate [#1644](https://github.com/chaos-mesh/chaos-mesh/pull/1644) 
+
+*   Others 
+    * [Merge] Chore(makefile): build e2e thing on local host [#1648](https://github.com/chaos-mesh/chaos-mesh/pull/1648)
+    * [Merge] Add more better logs in e2e tests [#1658](https://github.com/chaos-mesh/chaos-mesh/pull/1658)
+    * [Merge] Add dashboard hostNetwork option in helm [#1647](https://github.com/chaos-mesh/chaos-mesh/pull/1647)
+    * [Merge] GitHub action: upload chaosctl to s3 [#1623](https://github.com/chaos-mesh/chaos-mesh/pull/1623) [#1657](https://github.com/chaos-mesh/chaos-mesh/pull/1657) 
+
 ## Weekly Update (Mar,28 - Apr,4) 
 *   **Bugfixes**  
     * [Merge] Fix aws test failure [#1625](https://github.com/chaos-mesh/chaos-mesh/pull/1625)
