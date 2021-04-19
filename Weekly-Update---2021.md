@@ -1,3 +1,21 @@
+## Weekly Update (Apr,12 - Apr,18) 
+
+Release [v1.1.3](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.3)    
+
+*   **Enhancements**  
+    * [Merge] Chaos Dashboard web api for workflow [#1583](https://github.com/chaos-mesh/chaos-mesh/pull/1583)
+    * [Merge] Support awschaos in UI [#1682](https://github.com/chaos-mesh/chaos-mesh/pull/1682) 
+    * [Merge] Chaosd: add percentage of disk option in disk fill [#46](https://github.com/chaos-mesh/chaosd/pull/46) 
+
+*   **Bugfixes** 
+    * [Merge] Fix vauth.kb.io webhook, use the lowercase resource name [#1687](https://github.com/chaos-mesh/chaos-mesh/pull/1687)
+    * [Merge] Fix(ui): long text is not truncated [#1673](https://github.com/chaos-mesh/chaos-mesh/pull/1673) 
+
+*   Others  
+    * [Merge] Unified selector and new controller design [#1578](https://github.com/chaos-mesh/chaos-mesh/pull/1578)
+    * [Merge] Chaosd Enhance HTTP server & some refactors (LFX mentee)  [#31](https://github.com/chaos-mesh/chaosd/pull/31)
+    * [Merge] Fix chaosctl on nirvana [#1708](https://github.com/chaos-mesh/chaos-mesh/pull/1708) 
+
 ## Weekly Update (Apr,5 - Apr,11)  
 *   **Enhancements** 
     * [Merge] Support chaosctl tls connection [#1599](https://github.com/chaos-mesh/chaos-mesh/pull/1599)   
