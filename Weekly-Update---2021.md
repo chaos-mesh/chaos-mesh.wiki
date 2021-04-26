@@ -1,3 +1,20 @@
+## Weekly Update (Apr,19 - Apr,25) 
+
+Release [v1.2.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.2.0), [v1.1.4](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.4)         
+
+*   **Enhancements**  
+    * [Merge] Feat: support batch delete in UI [#1723](https://github.com/chaos-mesh/chaos-mesh/pull/1723)
+    * [Merge] Helm: enable chaos dashboard by default [#1730](https://github.com/chaos-mesh/chaos-mesh/pull/1730)
+
+*   **Bugfixes** 
+    * [Merge] Fix: let workflow and workflownode bypass the vauth webhook [#1681](https://github.com/chaos-mesh/chaos-mesh/pull/1681) 
+    * [Merge] Ddd check for whether duration is nil [#1719](https://github.com/chaos-mesh/chaos-mesh/pull/1719)
+    * [Merge] Fix "injection fails, delete the chaos does not clear the finalizer" [#1739](https://github.com/chaos-mesh/chaos-mesh/pull/1739) 
+
+*   Others 
+    * [Merge] E2e: disable chaos dashboard by default [#1734](https://github.com/chaos-mesh/chaos-mesh/pull/1734) 
+    * [Merge] Daemon: contain output in error when executing command [#1745](https://github.com/chaos-mesh/chaos-mesh/pull/1745)
+
 ## Weekly Update (Apr,12 - Apr,18) 
 
 Release [v1.1.3](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.3)    
