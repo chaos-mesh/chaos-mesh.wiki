@@ -1,3 +1,25 @@
+## Weekly Update (May,2 - May,9) 
+
+*   **Enhancements**  
+    * [Merge] Dashboard: add API for workflow [#1758](https://github.com/chaos-mesh/chaos-mesh/pull/1758) 
+    * [Merge] Refactor: creating children nodes with lables instead of updating status [#1683](https://github.com/chaos-mesh/chaos-mesh/pull/1683)
+
+*   Others  
+    * Bugbash: [#1762](https://github.com/chaos-mesh/chaos-mesh/pull/1762) [#1763](https://github.com/chaos-mesh/chaos-mesh/pull/1763) [#1764](https://github.com/chaos-mesh/chaos-mesh/pull/1764) [#1765](https://github.com/chaos-mesh/chaos-mesh/pull/1765) [#1768](https://github.com/chaos-mesh/chaos-mesh/pull/1768) [#1771](https://github.com/chaos-mesh/chaos-mesh/pull/1771) [#1777](https://github.com/chaos-mesh/chaos-mesh/pull/1777 [#1770](https://github.com/chaos-mesh/chaos-mesh/pull/1770) [#1773](https://github.com/chaos-mesh/chaos-mesh/pull/1773) [#1778](https://github.com/chaos-mesh/chaos-mesh/pull/1778) [#1776](https://github.com/chaos-mesh/chaos-mesh/pull/1776) [#1784](https://github.com/chaos-mesh/chaos-mesh/pull/1784) [#1791](https://github.com/chaos-mesh/chaos-mesh/pull/1791) [#1790](https://github.com/chaos-mesh/chaos-mesh/pull/1790) [#1795](https://github.com/chaos-mesh/chaos-mesh/pull/1795) [#1792](https://github.com/chaos-mesh/chaos-mesh/pull/1792) [#1803](https://github.com/chaos-mesh/chaos-mesh/pull/1803) [#1816](https://github.com/chaos-mesh/chaos-mesh/pull/1816) [#1797](https://github.com/chaos-mesh/chaos-mesh/pull/1797) [#1804](https://github.com/chaos-mesh/chaos-mesh/pull/1804) [#1775](https://github.com/chaos-mesh/chaos-mesh/pull/1775) [#1788](https://github.com/chaos-mesh/chaos-mesh/pull/1788) [#1774](https://github.com/chaos-mesh/chaos-mesh/pull/1774)
+
+## Weekly Update (Apr,25 - May,2)    
+*   **Bugfixes**  
+    * [Merge] Fix stresschaos e2e [#1744](https://github.com/chaos-mesh/chaos-mesh/pull/1744)
+*   Others 
+    * Chaosd
+       * [Merge] JVM attack support trigger gc [#3](https://github.com/WangXiangUSTC/byteman/pull/3) [1244a89](https://github.com/chaos-mesh/chaosd/pull/33/commits/1244a894841e6475bfe40aa653c8fae2e4fa5e95)
+       * [Merge] Disk attack add more test & fix some bug [#60](https://github.com/chaos-mesh/chaosd/pull/60) [48172d8](https://github.com/chaos-mesh/chaosd/pull/60/commits/48172d84cb1c0b81749d4e3debc0872da87146c2)
+    * [Merge] Feat: support GcpChaos in dashboard [#1686](https://github.com/chaos-mesh/chaos-mesh/pull/1686)
+    * [Merge] Bump version of kind node for fitting kind version [#1750](https://github.com/chaos-mesh/chaos-mesh/pull/1750)
+    * [Merge] Add cgo build tag for pkg/ptrace [#1748](https://github.com/chaos-mesh/chaos-mesh/pull/1748)
+    * [Merge] Update go-protoc version to 1.3.0 [#1752](https://github.com/chaos-mesh/chaos-mesh/pull/1752)
+    * [Merge] Helm: add some Kubernetes recommended labels when to deploy chaos mesh [#1735](https://github.com/chaos-mesh/chaos-mesh/pull/1735)
+
 ## Weekly Update (Apr,19 - Apr,25) 
 
 Release [v1.2.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.2.0), [v1.1.4](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.1.4)         
