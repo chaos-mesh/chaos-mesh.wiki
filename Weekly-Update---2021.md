@@ -1,3 +1,15 @@
+## Weekly Update (May,10 - May,16) 
+*   **Enhancements**  
+    * [Merge] PodNetworkChaos through reconciler [#1801](https://github.com/chaos-mesh/chaos-mesh/pull/1801)
+    * [Merge] Implement PodHttpChaos [#1706](https://github.com/chaos-mesh/chaos-mesh/pull/1706)
+    * Chaosd 
+      * [Merge] Add more disk attack support ,pr merged [#60](https://github.com/chaos-mesh/chaosd/pull/60)
+      * [Merge] upport JVM attack, pr merged [#33](https://github.com/chaos-mesh/chaosd/pull/33)
+
+*   Others 
+      * [Merge] build: also re-generate .pb.go files for pkg/chaoskernel/pb/bpfki.proto [#1824](https://github.com/chaos-mesh/chaos-mesh/pull/1824)
+      * [Merge] chore: appending go mod tidy check on other go.mod [#1823](https://github.com/chaos-mesh/chaos-mesh/pull/1824)
+
 ## Weekly Update (May,2 - May,9) 
 
 *   **Enhancements**  
