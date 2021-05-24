@@ -1,3 +1,25 @@
+## Weekly Update (May,17 - May,23) 
+*   **Enhancements**   
+    * Nirvana Branch
+      * [Merge] PodNetworkChaos through reconciler [#1801](https://github.com/chaos-mesh/chaos-mesh/pull/1801)
+      * [Merge] Condition controller [#1832](https://github.com/chaos-mesh/chaos-mesh/pull/1832)
+      * [Merge] Pause controller [#1831](https://github.com/chaos-mesh/chaos-mesh/pull/1831)
+    * Workflow 
+      * [Merge] Feat: compose the name of task and node [#1853](https://github.com/chaos-mesh/chaos-mesh/pull/1853)
+      * [Merge] Chore: change items in embed chaos to camelCase [#1859](https://github.com/chaos-mesh/chaos-mesh/pull/1859)
+    * HttpChaos 
+      * [Merge] Apply all matched rules in the order of rule list [rs-tproxy#9](https://github.com/chaos-mesh/rs-tproxy/pull/9)
+    * Chaosd
+      * [Merge] Implement Scheduling [#50](https://github.com/chaos-mesh/chaosd/pull/50) 
+      * [Merge] JVM attack: Simulate thread pool full in ThreadPoolExecutor [#4](https://github.com/WangXiangUSTC/byteman/pull/4)
+
+*   **Bugfixes**  
+
+    * [Merge] Split events if there are too many events to delete [#1865](https://github.com/chaos-mesh/chaos-mesh/pull/1865) 
+
+*   Others 
+    * [Merge] Dashboard API: adjust namespace with the target namespace when it is empty [#1854](https://github.com/chaos-mesh/chaos-mesh/pull/1854)
+
 ## Weekly Update (May,10 - May,16) 
 *   **Enhancements**  
     * [Merge] PodNetworkChaos through reconciler [#1801](https://github.com/chaos-mesh/chaos-mesh/pull/1801)
