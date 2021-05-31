@@ -1,3 +1,21 @@
+## Weekly Update (May,24 - May,30) 
+*   **Enhancements**   
+    * Nirvana Branch (2.0 Branch)
+      * [Merge] Support HTTPChaos [#1858](https://github.com/chaos-mesh/chaos-mesh/pull/1858)
+      * [Merge] Support JVM [#1871](https://github.com/chaos-mesh/chaos-mesh/pull/1871)
+      * [Merge] Add meaningful events message in controllers [#1863](https://github.com/chaos-mesh/chaos-mesh/pull/1863)
+      * [Merge] Implement schedule workflow [#1861](https://github.com/chaos-mesh/chaos-mesh/pull/1861)
+      * [Merge] Implement PodIOChaos through reconciler [#1836](https://github.com/chaos-mesh/chaos-mesh/pull/1836) 
+
+*   **Bugfixes**   
+    * [Merge] Fixed the issue where `OSThread` will be not unlocked if `ptrace` returns an error [#1888](https://github.com/chaos-mesh/chaos-mesh/pull/1888)
+
+*   Others  
+    * [Merge] Add tcp flags in iptables chain && minor fix [#1800](https://github.com/chaos-mesh/chaos-mesh/pull/1800)
+    * [Merge] Bump the version of controller-gen to v0.4.1 [#1880](https://github.com/chaos-mesh/chaos-mesh/pull/1880)
+    * [Merge] Bump kind to 0.11.0 for cgroupv2 [#1876](https://github.com/chaos-mesh/chaos-mesh/pull/1876)
+    * [Merge] Append workflow name for controlled chaos object [#1900](https://github.com/chaos-mesh/chaos-mesh/pull/1900)
+
 ## Weekly Update (May,17 - May,23) 
 *   **Enhancements**   
     * Nirvana Branch
