@@ -1,3 +1,24 @@
+## Weekly Update (May,31 - June,6) 
+*   **Enhancements**
+    * Nirvana (2.0 branch)
+      * [Merge] Merge nirvana into master [#1908](https://github.com/chaos-mesh/chaos-mesh/pull/1908)
+      * [Merge] Add webhook to reject updating chaos spec [#1926](https://github.com/chaos-mesh/chaos-mesh/pull/1926)
+    * Workflow
+      * [Merge] Structured event recorder for Workflow [#1909](https://github.com/chaos-mesh/chaos-mesh/pull/1909)
+      * [Merge] Appending UID for dashboard workflow and workflownode [#1934](https://github.com/chaos-mesh/chaos-mesh/pull/1934)
+    * Dashboard
+      * [Merge] Update some dashboard apis [#1916](https://github.com/chaos-mesh/chaos-mesh/pull/1916) [#1921](https://github.com/chaos-mesh/chaos-mesh/pull/1916)
+
+*   **Bugfixes**   
+    * [Merge] Fix: startup workflow bootstrap with fx [#1929](https://github.com/chaos-mesh/chaos-mesh/pull/1929)
+    * [Merge] Fix netoworkchaos heal [#1899](https://github.com/chaos-mesh/chaos-mesh/pull/1899) 
+
+*   Others   
+    * [Merge] Rename IoChaos to IOChaos [#1927](https://github.com/chaos-mesh/chaos-mesh/pull/1927)
+    * [Merge] Feat: also append workflow name for controlled chaos object [#1900](https://github.com/chaos-mesh/chaos-mesh/pull/1900)
+    * [Merge] Test: make memory e2e test more stable [#1907](https://github.com/chaos-mesh/chaos-mesh/pull/1907)
+    * [Merge] Fix: the bad camelCase conversion method [#1937](https://github.com/chaos-mesh/chaos-mesh/pull/1937)
+
 ## Weekly Update (May,24 - May,30) 
 *   **Enhancements**   
     * Nirvana Branch (2.0 Branch)
