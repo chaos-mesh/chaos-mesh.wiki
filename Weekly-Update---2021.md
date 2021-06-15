@@ -1,3 +1,21 @@
+## Weekly Update (June,7 - June,13) 
+*   **Enhancements**
+    * Dashboard
+      * [Merge] Add pause/start schedule api [#1942](https://github.com/chaos-mesh/chaos-mesh/pull/1942)
+      * [Merge] Update some archive fields [#1943](https://github.com/chaos-mesh/chaos-mesh/pull/1943)
+      * [Merge] Update state of chaos and schedule [#1946](https://github.com/chaos-mesh/chaos-mesh/pull/1946) [#1960](https://github.com/chaos-mesh/chaos-mesh/pull/1960)
+
+    * Workflow
+      * [Merge] Chaos node could also sync schedule [#1935](https://github.com/chaos-mesh/chaos-mesh/pull/1935)
+      * [Merge] Structured event recorder for Workflow [#1909](https://github.com/chaos-mesh/chaos-mesh/pull/1909) 
+
+*   Others
+      * [Merge] Update go mod and add test for schedule webhook [#1958](https://github.com/chaos-mesh/chaos-mesh/pull/1958)
+      * [Merge] Webhook refactor [#1948](https://github.com/chaos-mesh/chaos-mesh/pull/1948)
+      * [Merge] Fix: jvmchaos example [#1944](https://github.com/chaos-mesh/chaos-mesh/pull/1944)
+      * [Merge] Workflow dashboard api, change field names into snake_case [#1945](https://github.com/chaos-mesh/chaos-mesh/pull/1945)
+      * [Merge] Refine pr template [#1956](https://github.com/chaos-mesh/chaos-mesh/pull/1956)
+
 ## Weekly Update (May,31 - June,6) 
 *   **Enhancements**
     * Nirvana (2.0 branch)
