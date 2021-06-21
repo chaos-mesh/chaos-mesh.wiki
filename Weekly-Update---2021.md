@@ -1,3 +1,33 @@
+## Weekly Update (June,14 - June,20) 
+
+Release [v2.0.0-beta.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.0-beta.1) 
+
+*   **Enhancements**  
+    * Workflow 
+      * [Merge] Workflow: propagate deadline into children node [#1970](https://github.com/chaos-mesh/chaos-mesh/pull/1970)
+      * [Merge] Support task node [#1866](https://github.com/chaos-mesh/chaos-mesh/pull/1866)
+      * [Merge] Structured event recorder for Workflow [#1909](https://github.com/chaos-mesh/chaos-mesh/pull/1909)
+    * Dashboard
+      * [Merge] Feat: support new 2.0 features on the UI [#1977](https://github.com/chaos-mesh/chaos-mesh/pull/1977)
+      * [Merge] Add API to archive workflow [#1961](https://github.com/chaos-mesh/chaos-mesh/pull/1961) 
+      * [Merge] Migrate GCPChaos to 2.0 branch [#1936](https://github.com/chaos-mesh/chaos-mesh/pull/1936) 
+
+*   Others   
+      * [Merge] Chore: rename duration in workflowspec.template to deadline [#1973](https://github.com/chaos-mesh/chaos-mesh/pull/1973)
+      * [Merge] Chore: change the status of workflow, keep same with chaos [#1975](https://github.com/chaos-mesh/chaos-mesh/pull/1975)
+      * [Merge] Rename confusion names in workflow definition and status [#1984](https://github.com/chaos-mesh/chaos-mesh/pull/1984)
+      * [Merge] Chore: rename Tasks to Children [#1986](https://github.com/chaos-mesh/chaos-mesh/pull/1986)
+      * [Merge] Add IsOneShot function to fit PodKill and AwsRestart [#1979](https://github.com/chaos-mesh/chaos-mesh/pull/1979)
+      * [Merge] NetworkChaos: fix networkchaos without target [#1978](https://github.com/chaos-mesh/chaos-mesh/pull/1978)
+      * [Merge] Enable schedule webhook [#1972](https://github.com/chaos-mesh/chaos-mesh/pull/1972)
+      * [Merge] Avoid aggregating multiple different events [#1995](https://github.com/chaos-mesh/chaos-mesh/pull/1995)
+      * [Merge] Add rollme for chaos dashboard [#1996](https://github.com/chaos-mesh/chaos-mesh/pull/1996)
+      * [Merge] Fix: migration script [#1983](https://github.com/chaos-mesh/chaos-mesh/pull/1983)
+      * [Merge] Dashboard: fix some bugs #1967 [#1969](https://github.com/chaos-mesh/chaos-mesh/pull/1969) [#1988](https://github.com/chaos-mesh/chaos-mesh/pull/1988) [#1990](https://github.com/chaos-mesh/chaos-mesh/pull/1990)
+      * [Merge] Update migration file [#1985](https://github.com/chaos-mesh/chaos-mesh/pull/1985)
+      * [Merge] Check schedule.IsPaused before getRecent UnmetScheduleTime [#1962](https://github.com/chaos-mesh/chaos-mesh/pull/1962)
+      * [Merge] Custom pause image for Pod Failure chaos [#1981](https://github.com/chaos-mesh/chaos-mesh/pull/1981) 
+
 ## Weekly Update (June,7 - June,13) 
 *   **Enhancements**
     * Dashboard
