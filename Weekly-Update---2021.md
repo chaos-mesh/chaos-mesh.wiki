@@ -1,3 +1,22 @@
+## Weekly Update (June,21 - June,27)
+
+Release Chaosd [v1.0.0](https://github.com/chaos-mesh/chaosd/releases/tag/v1.0.0) 
+*   **Enhancements**   
+    * Chaosd
+      * [Merge] Simulate port is already allocated [#67](https://github.com/chaos-mesh/chaosd/pull/67)
+      * [Merge] Add more dns attack support [#66](https://github.com/chaos-mesh/chaosd/pull/66)
+    * Chaos Dashboard
+      * [Merge] Chore: full search [#2006](https://github.com/chaos-mesh/chaos-mesh/pull/2006)
+      * [Merge] Chore: create workflow tasks recursively [#2015](https://github.com/chaos-mesh/chaos-mesh/pull/2015)
+
+*   **Bugfixes**  
+      * [Merge] Fix: use patch instead of update within podfailure [#2020](https://github.com/chaos-mesh/chaos-mesh/pull/2020)
+
+*   Others   
+      * [Merge] Fix gitVersion in <binary> version [#2005](https://github.com/chaos-mesh/chaos-mesh/pull/2005) 
+      * [Merge] Chore: remove the detail output of go download [#2013](https://github.com/chaos-mesh/chaos-mesh/pull/2013)
+      * [Merge] Update the example of workflow [#2012](https://github.com/chaos-mesh/chaos-mesh/pull/2012)
+
 ## Weekly Update (June,14 - June,20) 
 
 Release [v2.0.0-beta.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.0-beta.1) 
