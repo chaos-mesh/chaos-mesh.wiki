@@ -1,3 +1,13 @@
+## Weekly Update (June,28 - July,04)
+*   **Enhancements**   
+    * Dashboard
+      * [Merge] Chore: create workflow tasks recursively [#2015](https://github.com/chaos-mesh/chaos-mesh/pull/2015)
+      * [Merge] Chore: support workflow task node on UI [#2046](https://github.com/chaos-mesh/chaos-mesh/pull/2046)
+
+*   **Bugfixes**  
+    * Bugfix
+      * [Merge] Fix: task node could also be trigger by child workflow node [#2044](https://github.com/chaos-mesh/chaos-mesh/pull/2044)
+
 ## Weekly Update (June,21 - June,27)
 
 Release Chaosd [v1.0.0](https://github.com/chaos-mesh/chaosd/releases/tag/v1.0.0) 
