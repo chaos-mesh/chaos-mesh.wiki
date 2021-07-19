@@ -11,8 +11,8 @@
 *   **Enhancements** 
     * [Merge] Feat: enriching events for workflow [#2083](https://github.com/chaos-mesh/chaos-mesh/pull/2083)
     * Dashboard
-      * Add API for task node [#2062](https://github.com/chaos-mesh/chaos-mesh/pull/2062)
-      * Sort experiments(schedules and workflows) [#2056](https://github.com/chaos-mesh/chaos-mesh/pull/2056) 
+      * [Merge] Add API for task node [#2062](https://github.com/chaos-mesh/chaos-mesh/pull/2062)
+      * [Merge] Sort experiments(schedules and workflows) [#2056](https://github.com/chaos-mesh/chaos-mesh/pull/2056) 
 
 *   **Bugfixes**   
     * [Merge] Fix: duplicated field created_at with which in gorm.Model [#2081](https://github.com/chaos-mesh/chaos-mesh/pull/2081) 
