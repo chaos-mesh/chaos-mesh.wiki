@@ -1,16 +1,25 @@
+## Weekly Update (July,12 - July,18) 
+*   **Bugfixes** 
+    * [Merge] Alert when no record has been selected [#2111](https://github.com/chaos-mesh/chaos-mesh/pull/2111)
+    * [Merge] Incorrect ENV using in env test TEST_USE_EXISTING_CLUSTER [#2124](https://github.com/chaos-mesh/chaos-mesh/pull/2124) 
+
+*   Others
+    * [Merge] Integrate with delve [#2104](https://github.com/chaos-mesh/chaos-mesh/pull/2104)
+    * [Merge] Dashboard: Show create_time at workflow list page [#2123](https://github.com/chaos-mesh/chaos-mesh/pull/2123)
+
 ## Weekly Update (July,04 - July,11)
 *   **Enhancements** 
-    * [Merge] [Done] Feat: enriching events for workflow [#2083](https://github.com/chaos-mesh/chaos-mesh/pull/2083)
+    * [Merge] Feat: enriching events for workflow [#2083](https://github.com/chaos-mesh/chaos-mesh/pull/2083)
     * Dashboard
       * Add API for task node [#2062](https://github.com/chaos-mesh/chaos-mesh/pull/2062)
       * Sort experiments(schedules and workflows) [#2056](https://github.com/chaos-mesh/chaos-mesh/pull/2056) 
 
 *   **Bugfixes**   
-    * [Merge]Fix: duplicated field created_at with which in gorm.Model [#2081](https://github.com/chaos-mesh/chaos-mesh/pull/2081) 
+    * [Merge] Fix: duplicated field created_at with which in gorm.Model [#2081](https://github.com/chaos-mesh/chaos-mesh/pull/2081) 
 
 *   Others   
-    * [Merge]ChoreL show children of task node [#2086](https://github.com/chaos-mesh/chaos-mesh/pull/2086)
-    * [Merge]GitHub: upload schedule-migration binary [#2085](https://github.com/chaos-mesh/chaos-mesh/pull/2085) [#2089](https://github.com/chaos-mesh/chaos-mesh/pull/2089) 
+    * [Merge] ChoreL show children of task node [#2086](https://github.com/chaos-mesh/chaos-mesh/pull/2086)
+    * [Merge] GitHub: upload schedule-migration binary [#2085](https://github.com/chaos-mesh/chaos-mesh/pull/2085) [#2089](https://github.com/chaos-mesh/chaos-mesh/pull/2089) 
 
 ## Weekly Update (June,28 - July,04)
 *   **Enhancements**   
