@@ -1,3 +1,17 @@
+## Weekly Update (July,19 - July,25)  
+
+Release [v2.0.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.0) 
+ 
+*   **Bugfixes**  
+    * [Merge] Fix: deadline reconciler, keep deadline exceed with true [#2120](https://github.com/chaos-mesh/chaos-mesh/pull/2120)
+    * [Merge] ​Fix: missing created_at field [#2123](https://github.com/chaos-mesh/chaos-mesh/pull/2123)
+    * [Merge] Frontend: mapping template type to fields [#2137](https://github.com/chaos-mesh/chaos-mesh/pull/2137)
+
+*   Others 
+    * Dashboard
+      * [Merge] Chore: show status on single page [#2126](https://github.com/chaos-mesh/chaos-mesh/pull/2126)
+      * [Merge] Chore: disable scope in advance [#2135](https://github.com/chaos-mesh/chaos-mesh/pull/2135)
+
 ## Weekly Update (July,12 - July,18) 
 *   **Bugfixes** 
     * [Merge] Alert when no record has been selected [#2111](https://github.com/chaos-mesh/chaos-mesh/pull/2111)
