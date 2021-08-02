@@ -1,3 +1,10 @@
+## Weekly Update (July,26 - Aug,01)
+
+*   **Bugfixes**   
+   ​* [Merge] Fix: do not use tls while connected to bpkfi [#2157](https://github.com/chaos-mesh/chaos-mesh/pull/2157)
+   ​* [Merge] Fix data race in client and daemon [#2168](https://github.com/chaos-mesh/chaos-mesh/pull/2168)
+   ​* [Merge] Fix: i18n [#2169](https://github.com/chaos-mesh/chaos-mesh/pull/2169)  
+
 ## Weekly Update (July,19 - July,25)  
 
 Release [v2.0.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.0) 
