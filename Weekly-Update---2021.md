@@ -1,3 +1,10 @@
+## Weekly Update (Aug,02 - Aug,08) 
+ 
+*   Others 
+    * [Merge] Automatically generate webhook for a chaos type [#2122]((https://github.com/chaos-mesh/chaos-mesh/pull/2122)
+    * [Merge] feat: add junit report xml output [#2170])(https://github.com/chaos-mesh/chaos-mesh/pull/2170) 
+    * [Merge] Check the length of parts while using ParseNamespacedName and ParseNamespacedNameContainer [#2141]((https://github.com/chaos-mesh/chaos-mesh/pull/2143) 
+
 ## Weekly Update (July,26 - Aug,01)
 
 *   **Bugfixes**    
