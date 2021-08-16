@@ -1,3 +1,10 @@
+## Weekly Update (Aug,09 - Aug,15) 
+*   Others 
+    * [Merge] Chaosd JVM attack: fix the issue that can not install the agent to java process from root [#9](https://github.com/chaos-mesh/byteman/pull/9)
+    * [Merge] Workflow: Eliminate redundant code [#2221](https://github.com/chaos-mesh/chaos-mesh/pull/2221)
+    * [Merge] Support setting ​​Imagepullsecrets in value.yaml [#2203](https://github.com/chaos-mesh/chaos-mesh/pull/2203)
+    * [Merge] HTTPChaos: fix bugs in replace or patch body; add validators and (e2e) tests [#2207](https://github.com/chaos-mesh/chaos-mesh/pull/2207)
+
 ## Weekly Update (Aug,02 - Aug,08) 
  
 *   Others 
