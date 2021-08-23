@@ -1,3 +1,20 @@
+## Weekly Update (Aug,16 - Aug,22) 
+
+*   **Enhancements** 
+    * [Merge] Add apiserver for chaosctl [#2192](https://github.com/chaos-mesh/chaos-mesh/pull/2192)
+
+*   **Bugfixes**  
+    * [Merge] Fixed: the broken webhook for workflow [#2225](https://github.com/chaos-mesh/chaos-mesh/pull/2225)
+    * [Merge] Use `host-sys` in fuse dev privilege granting [#2242](https://github.com/chaos-mesh/chaos-mesh/pull/2242)
+    * [Merge] Fixed: the patched annotation will overwrite the original annotation of pod [#2183](https://github.com/chaos-mesh/chaos-mesh/pull/2183) 
+
+*   Others 
+    * [Merge] Workflow: Eliminate redundant code [#2221](https://github.com/chaos-mesh/chaos-mesh/pull/2221)
+    * [Merge] Chore: related changes on frontend about [#2221](https://github.com/chaos-mesh/chaos-mesh/pull/2221) [#2234](https://github.com/chaos-mesh/chaos-mesh/pull/2234)
+    * [Merge] Skip test if the only change is markdown files [#2244](https://github.com/chaos-mesh/chaos-mesh/pull/2244)
+    * [Merge] Minon improvement for chaos-dlv [#224](https://github.com/chaos-mesh/chaos-mesh/pull/224)
+    * [Merge] Replace ChaosInstance and ChaosList with GenericChaos and GenericChaosList [#2217](https://github.com/chaos-mesh/chaos-mesh/pull/2217)
+
 ## Weekly Update (Aug,09 - Aug,15) 
 *   Others 
     * [Merge] Chaosd JVM attack: fix the issue that can not install the agent to java process from root [#9](https://github.com/chaos-mesh/byteman/pull/9)
