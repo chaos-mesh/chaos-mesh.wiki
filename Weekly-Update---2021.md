@@ -1,3 +1,13 @@
+## Weekly Update (Aug,23 - Aug,29) 
+*   **Bugfixes** 
+    * [Merge] Fix(StressChaos): containerNames problem [#2245](https://github.com/chaos-mesh/chaos-mesh/pull/2245)
+    * [Merge] Fix: the download url of kubebuilder [#2249](https://github.com/chaos-mesh/chaos-mesh/pull/2249)
+
+*   Others
+    * [Merge] Refactor: add SpawnObject and SpawnList for ChaosKind [#2254](https://github.com/chaos-mesh/chaos-mesh/pull/2254)
+    * [Merge] Scope PSP more tightly, based on chart values [#2098](https://github.com/chaos-mesh/chaos-mesh/pull/2098)
+    * [Merge] Bump controller runtime to 0.9.5 [#2195](https://github.com/chaos-mesh/chaos-mesh/pull/2195)  
+
 ## Weekly Update (Aug,16 - Aug,22) 
 
 *   **Enhancements** 
