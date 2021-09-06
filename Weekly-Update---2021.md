@@ -1,3 +1,19 @@
+## Weekly Update (Aug,30 - Sep,05) 
+*   **Enhancements** 
+    * [Merge] Update proxy method & some other listed updates [#10](https://github.com/chaos-mesh/rs-tproxy/pull/10)
+    * [Merge] Add admission webhooks for schedule and workflow [#2239](https://github.com/chaos-mesh/chaos-mesh/pull/2239)
+    * [Merge] Refactor: experiments related APIs [#2218](https://github.com/chaos-mesh/chaos-mesh/pull/2218)
+
+*   **Bugfixes** 
+    * [Merge] Fix: disable duration when chaos is instant [#2269](https://github.com/chaos-mesh/chaos-mesh/issues/2229)
+    * [Merge] Fix: add some annotation to pull request template [#2276](https://github.com/chaos-mesh/chaos-mesh/pull/2276)
+
+*   Others
+    * [Merge] Move [InnerObjectWithCustomStatus],[InnerObjectWithSelector] to api/v1alpha1 and add static check [#2262](https://github.com/chaos-mesh/chaos-mesh/pull/2262) 
+    * [Merge] Makefile: use tools in docker [#2250](https://github.com/chaos-mesh/chaos-mesh/pull/2250) 
+    * [Merge] Chore: remove unused codes [#2195](https://github.com/chaos-mesh/chaos-mesh/pull/2195)
+    * [Merge] Chore: upgrade kind apiVersion to v1alpha4 [#2258](https://github.com/chaos-mesh/chaos-mesh/pull/2258) 
+
 ## Weekly Update (Aug,23 - Aug,29) 
 *   **Bugfixes** 
     * [Merge] Fix(StressChaos): containerNames problem [#2245](https://github.com/chaos-mesh/chaos-mesh/pull/2245)
