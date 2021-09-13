@@ -1,3 +1,14 @@
+## Weekly Update (Sep,06 - Sep,12)
+
+*   **Bugfixes**  
+    * [Merge] Add schedule and workflow to a special kinds map [#2279](https://github.com/chaos-mesh/chaos-mesh/pull/2279)
+    * [Merge] Fix the dependency of `generate` [#2282](https://github.com/chaos-mesh/chaos-mesh/pull/2282) 
+
+*   Others
+    * [Merge] Chore: always build swagger server [#2284](https://github.com/chaos-mesh/chaos-mesh/pull/2284)
+    * [Merge] Fix: add some annotation to pull request template [#2276](https://github.com/chaos-mesh/chaos-mesh/pull/2276)
+    * [Merge] Use v1 rather than v1beta1 for admissionregistration.k8s.io apiVersion in webhooks [#2292](https://github.com/chaos-mesh/chaos-mesh/pull/2292) 
+
 ## Weekly Update (Aug,30 - Sep,05) 
 *   **Enhancements** 
     * [Merge] Update proxy method & some other listed updates [#10](https://github.com/chaos-mesh/rs-tproxy/pull/10)
