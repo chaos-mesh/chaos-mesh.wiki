@@ -1,3 +1,17 @@
+## Weekly Update (Sep,13 - Sep,19)
+
+*   **Bugfixes**  
+    * [Merge] Fix: persist event with UTC Time [#2303](https://github.com/chaos-mesh/chaos-mesh/pull/2303)
+
+*   Others
+    * [Merge] Use v1 rather than v1beta1 for admissionregistration.k8s.io apiVersion in webhooks [#2292](https://github.com/chaos-mesh/chaos-mesh/pull/2292) 
+    * [Merge] Chaos Dashboard can't create an experiment due to no namespace or label selectors [#2306](https://github.com/chaos-mesh/chaos-mesh/pull/2306)
+    * [Merge] Failed to apply chaos: unable to flush ip sets for pod [#2300](https://github.com/chaos-mesh/chaos-mesh/pull/2300)  
+    * [Merge] Build only when dockerfile is modified [#2299](https://github.com/chaos-mesh/chaos-mesh/pull/2299)
+    * [Merge] Add label to skip script test [#2296](https://github.com/chaos-mesh/chaos-mesh/pull/2296)
+    * [Merge] Add version to helm install / helm upgrade [#2315](https://github.com/chaos-mesh/chaos-mesh/pull/2315)
+    * [Merge] Add aarch64 release in ci [tproxy#15](https://github.com/chaos-mesh/rs-tproxy/pull/15)
+
 ## Weekly Update (Sep,06 - Sep,12)
 
 *   **Bugfixes**  
