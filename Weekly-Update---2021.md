@@ -1,3 +1,13 @@
+## Weekly Update (Sep,20 - Sep,26) 
+*   **Enhancements**  
+    * [Merge] Feat: enable chaos-controller-manager leader election [#2291](https://github.com/chaos-mesh/chaos-mesh/pull/2291)  
+
+*   Others
+    * [Merge] e2e test on kubernetes v1.22.1 [#2301](https://github.com/chaos-mesh/chaos-mesh/pull/2301)
+    * [Merge] Replace fake.NewFakeClient with NewClientBuilder since the NewFakeClient method is already deprecated [#2332](https://github.com/chaos-mesh/chaos-mesh/pull/2332) 
+    * [Merge] Make the managed-by label a const value [#2325](https://github.com/chaos-mesh/chaos-mesh/pull/2325) 
+    * [Merge] Remove the duplicated GetObjectMeta method [#2324](https://github.com/chaos-mesh/chaos-mesh/pull/2324) 
+
 ## Weekly Update (Sep,13 - Sep,19)
 
 *   **Bugfixes**  
