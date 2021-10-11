@@ -8,8 +8,6 @@
 *   Others
     * [Merge] Chaos Daemon supports arm64 [#2340](https://github.com/chaos-mesh/chaos-mesh/pull/2340)
     * [Merge] Upgrade kind version on e2e tests [#2339](https://github.com/chaos-mesh/chaos-mesh/pull/2339)
-    * [Merge] Add github action to build on multiple arch [#2352](https://github.com/chaos-mesh/chaos-mesh/pull/2352)
-    * [Merge] Better way to gen command [#2336](https://github.com/chaos-mesh/chaos-mesh/pull/2336)
     * [Merge] Build(install.sh): Bump kind kind version to 0.11.1 [#2357](https://github.com/chaos-mesh/chaos-mesh/pull/2357)
  
 ## Weekly Update (Sep,20 - Sep,26) 
