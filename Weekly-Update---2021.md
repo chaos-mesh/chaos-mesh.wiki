@@ -1,7 +1,4 @@
 ## Weekly Update (Sep,27 - Oct,10)
-*   **Enhancements**  
-    * [Merge] Add two environment flags: `ENABLED_CONTROLLERS` and `ENABLED_WEBHOOKS` [#2214](https://github.com/chaos-mesh/chaos-mesh/pull/2214)
-
 *   **Bugfixes**      
     * [Merge] Fixed: Creating StressChaos on dashboard will cause unexpected arguments [#2349](https://github.com/chaos-mesh/chaos-mesh/pull/2349)
 
@@ -9,6 +6,7 @@
     * [Merge] Chaos Daemon supports arm64 [#2340](https://github.com/chaos-mesh/chaos-mesh/pull/2340)
     * [Merge] Upgrade kind version on e2e tests [#2339](https://github.com/chaos-mesh/chaos-mesh/pull/2339)
     * [Merge] Build(install.sh): Bump kind kind version to 0.11.1 [#2357](https://github.com/chaos-mesh/chaos-mesh/pull/2357)
+    * [Merge] Better way to gen command [#2336](https://github.com/chaos-mesh/chaos-mesh/pull/2336)
  
 ## Weekly Update (Sep,20 - Sep,26) 
 *   **Enhancements**  
