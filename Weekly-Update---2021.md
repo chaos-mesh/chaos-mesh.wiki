@@ -1,3 +1,18 @@
+## Weekly Update (Oct,11 - Oct,17)
+*   **Enhancements** 
+    * [Merge] Add `ENABLED_CONTROLLERS` and `ENABLED_WEBHOOKS` falgs to control controllers and webhooks #2214
+
+*   **Bugfixes**
+    * [Merge] Fixed: label selectors on dashboard don't work #2364
+    * [Merge] Fix image tag output in github action #2370
+    * [Merge] BugBash (Kubecon event): #2375 #2374 #2377 #2373 
+
+*   Others 
+    * [Merge] Add github action to build on multiple arch #2352
+    * [Merge] Add new chaos-builder marker 'chaos-mesh:experiment` #2353
+    * [Merge] CI: add skywalking eyes license header check #2358
+    * [Merge] Spawn new object before validating EmbedChaos #2371
+
 ## Weekly Update (Sep,27 - Oct,10)
 *   **Bugfixes**      
     * [Merge] Fixed: Creating StressChaos on dashboard will cause unexpected arguments [#2349](https://github.com/chaos-mesh/chaos-mesh/pull/2349)
