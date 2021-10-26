@@ -1,3 +1,14 @@
+## Weekly Update (Oct,18 - Oct,24) 
+*   **Enhancements** 
+    * [Merge] NetworkChaos: support select different interface in networkchaos [#2290](https://github.com/chaos-mesh/chaos-mesh/pull/2290)
+
+*   **Bugfixes**
+    * [Merge] Fix: initialize phase selector and pods to fix the failure of loading from the archive list on the dashboard [#2394](https://github.com/chaos-mesh/chaos-mesh/pull/2394) 
+    * [Merge] Fix: repair field names to camelCase [#2408](https://github.com/chaos-mesh/chaos-mesh/pull/2408)
+
+*   Others 
+    * [Merge] Use SHA256 rather than SHA1 [#2380](https://github.com/chaos-mesh/chaos-mesh/pull/2380)
+
 ## Weekly Update (Oct,11 - Oct,17)
 *   **Enhancements** 
     * [Merge] Add `ENABLED_CONTROLLERS` and `ENABLED_WEBHOOKS` flags to control controllers and webhooks [#2214](https://github.com/chaos-mesh/chaos-mesh/pull/2214)
