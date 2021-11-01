@@ -1,3 +1,7 @@
+## Weekly Update (Oct,25 - Oct,31) 
+*   **Bugfixes**
+[Done] fix finalizers outdated bug on two phase conflict #2430
+
 ## Weekly Update (Oct,18 - Oct,24) 
 *   **Enhancements** 
     * [Merge] NetworkChaos: support select different interface in networkchaos [#2290](https://github.com/chaos-mesh/chaos-mesh/pull/2290)
