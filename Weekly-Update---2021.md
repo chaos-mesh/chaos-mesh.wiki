@@ -1,6 +1,14 @@
 ## Weekly Update (Oct,25 - Oct,31) 
+
+*   **Enhancements**  
+    * [Merge] PhysicalMachineChaos: support clock && partition and dns action in network [#2405](https://github.com/chaos-mesh/chaos-mesh/pull/2405)
+
 *   **Bugfixes**
-[Done] fix finalizers outdated bug on two phase conflict #2430
+    * [Merge] Fix finalizers outdated bug on two phase conflict [#2430](https://github.com/chaos-mesh/chaos-mesh/pull/2430)
+
+*   Others
+    * [Merge] TimeChaos: generate a fake image from c source code [#2404](https://github.com/chaos-mesh/chaos-mesh/pull/2404)
+
 
 ## Weekly Update (Oct,18 - Oct,24) 
 *   **Enhancements** 
