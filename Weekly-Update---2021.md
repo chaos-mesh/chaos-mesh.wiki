@@ -1,3 +1,19 @@
+## Weekly Update (Nov,01 - Nov,07)
+*   **Enhancements** 
+
+    * [Merge] Feat(metrics): add schedule and workflow metrics [#2402](https://github.com/chaos-mesh/chaos-mesh/pull/2402)
+    * [Merge] Prepares for physical machine auth: add genericSelector struct [#2442](https://github.com/chaos-mesh/chaos-mesh/pull/2442)
+    * [Merge] Chore: rename PodMode to SelectorMode [#2457](https://github.com/chaos-mesh/chaos-mesh/pull/2457) 
+
+*   **Bugfixes**
+    * [Merge] Fix schedule workflow webhook [#2454](https://github.com/chaos-mesh/chaos-mesh/pull/2454)
+    * [Merge] Fix: bundle UI assets when building dashboard [#2456](https://github.com/chaos-mesh/chaos-mesh/pull/2456)
+
+*   Others
+    * [Merge] Typo: fix FixedPercentPodMod and RandomMaxPercentPodMod [#2467](https://github.com/chaos-mesh/chaos-mesh/pull/2467)
+    * [Merge] Overwrite GORPOXY in the Makefile [#2455](https://github.com/chaos-mesh/chaos-mesh/pull/2455)
+    * [Merge] Update pr template [#2439](https://github.com/chaos-mesh/chaos-mesh/pull/2439)
+
 ## Weekly Update (Oct,25 - Oct,31) 
 
 *   **Enhancements**  
