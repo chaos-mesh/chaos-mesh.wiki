@@ -1,3 +1,14 @@
+## Weekly Update (Nov,08 - Nov,14)
+
+*   **Bugfixes**
+    * [Merge] Fix: leader election create cm in target namespace [#2474](https://github.com/chaos-mesh/chaos-mesh/pull/2474)
+
+*   Others
+    * [Merge] Building images on GitHub Action [#2470](https://github.com/chaos-mesh/chaos-mesh/pull/2470) [#2481](https://github.com/chaos-mesh/chaos-mesh/pull/2481) [#2488](https://github.com/chaos-mesh/chaos-mesh/pull/2488)
+    * [Merge] Migrating from dockerhub to ghcr.io [#2462](https://github.com/chaos-mesh/chaos-mesh/pull/2462) [#2482](https://github.com/chaos-mesh/chaos-mesh/pull/2482)
+    * [Merge] [bpfki](https://github.com/chaos-mesh/bpfki): upgrade absl to support arm build system  
+    * [Merge] Makefile: natively build without setting platform [#2495](https://github.com/chaos-mesh/chaos-mesh/pull/2495)
+
 ## Weekly Update (Nov,01 - Nov,07)
 *   **Enhancements** 
 
