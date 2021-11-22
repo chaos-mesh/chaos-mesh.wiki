@@ -1,3 +1,23 @@
+## Weekly Update (Nov,15 - Nov,21)
+*   **Enhancements**
+
+    * [Merge] Support JVMChaos in Dashboard [#2529](https://github.com/chaos-mesh/chaos-mesh/pull/2529)
+
+*   **Bugfixes**  
+
+    * [Merge] Fix dashboard mysql bug [#2502](https://github.com/chaos-mesh/chaos-mesh/pull/2502)
+    * [Merge] Test: run test for crclients pkg [#2512](https://github.com/chaos-mesh/chaos-mesh/pull/2512)
+    * [Merge] Makefile: remove buildx and load argument [#2522](https://github.com/chaos-mesh/chaos-mesh/pull/2522)
+    * [Merge] Fix: can’t load schedule archives [#2524](https://github.com/chaos-mesh/chaos-mesh/pull/2524)
+    * [Merge] Client: use updatedClient to fix cache issue [#2534](https://github.com/chaos-mesh/chaos-mesh/pull/2534) 
+
+*   Others
+
+    * [Merge] Chore: change project name for build-env and dev-env [#2528](https://github.com/chaos-mesh/chaos-mesh/pull/2528)
+    * [Merge] Chore: restructure image for primary components in helm [#2496](https://github.com/chaos-mesh/chaos-mesh/pull/2496)
+    * [Merge] Chore: remove useless rollme [#2517](https://github.com/chaos-mesh/chaos-mesh/pull/2517)
+    * [Merge] Dashboard: remove datasource in log [#2532](https://github.com/chaos-mesh/chaos-mesh/pull/2532)
+
 ## Weekly Update (Nov,08 - Nov,14)
 
 *   **Bugfixes**
