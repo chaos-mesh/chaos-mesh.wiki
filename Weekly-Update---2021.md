@@ -1,3 +1,20 @@
+## Weekly Update (Nov,22 - Nov,28) 
+*   **Enhancements** 
+
+    * [Merge] Feat: show event and yaml component for workflow [#2275](https://github.com/chaos-mesh/chaos-mesh/pull/2275) 
+    * [Merge] Easily to send HTTP request in task node [#2308](https://github.com/chaos-mesh/chaos-mesh/pull/2308) 
+
+*   **Bugfixes**  
+
+    * [Merge] Resolve error with utils package [#2547](https://github.com/chaos-mesh/chaos-mesh/pull/2547)
+    * [Merge] Auth: add rooturl configuration in gcp authentication [#2554](https://github.com/chaos-mesh/chaos-mesh/pull/2554)
+    * [Merge] Fix(daemon): allow docker client use low version API [#2544](https://github.com/chaos-mesh/chaos-mesh/pull/2544)
+    * [Merge] Add capabilities for APIVersion of cert-manager [#2552](https://github.com/chaos-mesh/chaos-mesh/pull/2552)
+
+*   Others
+
+    * [Merge] Daemon: avoid tls downgrade attack by setting min version of tls [#2558](https://github.com/chaos-mesh/chaos-mesh/pull/2558)
+
 ## Weekly Update (Nov,15 - Nov,21)
 *   **Enhancements**
 
