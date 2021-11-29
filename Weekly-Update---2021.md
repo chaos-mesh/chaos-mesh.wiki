@@ -1,4 +1,6 @@
 ## Weekly Update (Nov,22 - Nov,28) 
+Release [v2.0.5](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.5), [v1.2.4](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.2.4)
+
 *   **Enhancements** 
 
     * [Merge] Feat: show event and yaml component for workflow [#2275](https://github.com/chaos-mesh/chaos-mesh/pull/2275) 
