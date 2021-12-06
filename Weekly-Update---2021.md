@@ -1,3 +1,18 @@
+## Weekly Update (Nov,29 - Dev,05)
+Release [v2.1.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.0)
+ 
+*   **Enhancements**  
+    * [Merge] Feat(metrics): add archived objects metrics for chaos-dashboard [#2568](https://github.com/chaos-mesh/chaos-mesh/pull/2568)
+    * [Merge] Refactor: pod selector [#2318](https://github.com/chaos-mesh/chaos-mesh/pull/2318)
+
+*   **Bugfixes**  
+    * [Merge] Fix(ui): unable to load from objects [#2585](https://github.com/chaos-mesh/chaos-mesh/pull/2585)
+    * [Merge] Fix: always use latest for build-env and dev-env [#2582](https://github.com/chaos-mesh/chaos-mesh/pull/2582)
+    * [Merge] Fix: helm install error [#2591](https://github.com/chaos-mesh/chaos-mesh/pull/2591)
+
+*   Others
+    * [Merge] Helm: update manifests for cert-manager/v1 API [#2302](https://github.com/chaos-mesh/chaos-mesh/pull/2302)
+
 ## Weekly Update (Nov,22 - Nov,28) 
 Release [v2.0.5](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.5), [v1.2.4](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v1.2.4)
 
