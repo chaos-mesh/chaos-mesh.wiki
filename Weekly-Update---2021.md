@@ -1,3 +1,19 @@
+## Weekly Update (Dev,06 - Dev,12)
+Release [v2.1.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.1)
+*   **Enhancements** 
+
+    * [Merge] Feat(metrics): add emitted event counter metric [#2435](https://github.com/chaos-mesh/chaos-mesh/pull/2435)
+    * [Merge] Feat(metrics): add iptables, ipset and tc metrics [#2540](https://github.com/chaos-mesh/chaos-mesh/pull/2540)
+
+*   **Bugfixes**  
+
+    * [Merge] Add pipeline controller, take common controllers into a pipeline in order [#2465](https://github.com/chaos-mesh/chaos-mesh/pull/2465)
+
+*   Others 
+
+    * [Merge] Refactor pkg/time [#2570](https://github.com/chaos-mesh/chaos-mesh/pull/2570)
+    * [Merge] JVMChaos：SQLHelper some optimize && add unit test [byteman-helper/2](https://github.com/WangXiangUSTC/byteman-helper/pull/2)
+
 ## Weekly Update (Nov,29 - Dev,05)
 Release [v2.1.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.0)
  
