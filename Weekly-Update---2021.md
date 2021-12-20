@@ -1,3 +1,21 @@
+## Weekly Update (Dec,13 - Dec,19)
+*   **Enhancements** 
+    * [Merge] Feat(metrics): add bpm controlled processes metrics [#2497](https://github.com/chaos-mesh/chaos-mesh/pull/2497) 
+    * [Merge] Feat(metrics): add gRPC client request duration histogram metric [#2458](https://github.com/chaos-mesh/chaos-mesh/pull/2458)
+    * [Merge] Feat: enable mTLS between chaos-controller-manager and chaosd [#2580](https://github.com/chaos-mesh/chaos-mesh/pull/2580)
+    * [Merge] Chore: divide http and https server [#113](https://github.com/chaos-mesh/chaosd/pull/113)
+
+*   **Bugfixes** 
+    * [Merge] Fixed: Schedule with default value of historyLimit is not working as expected [#2618](https://github.com/chaos-mesh/chaos-mesh/pull/2618)
+    * [Merge] Fix the order of generating tasks in make scripts [#2600](https://github.com/chaos-mesh/chaos-mesh/pull/2600)
+
+*   Others 
+    * [Merge] Refactor pkg/time [#2570](https://github.com/chaos-mesh/chaos-mesh/pull/2570)
+    * [Merge] Feat!: UI monorepo [#2590](https://github.com/chaos-mesh/chaos-mesh/pull/2590)
+    * [Merge] Update tproxy of HTTPChaos [#2555](https://github.com/chaos-mesh/chaos-mesh/pull/2555)
+    * [Merge] Dashboard: rename `physic` to `hosts` [#2645](https://github.com/chaos-mesh/chaos-mesh/pull/2645)
+    * [Merge] Providing additional printer [#2526](https://github.com/chaos-mesh/chaos-mesh/pull/2526)
+ 
 ## Weekly Update (Dec,06 - Dec,12)
 Release [v2.1.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.1)
 *   **Enhancements** 
