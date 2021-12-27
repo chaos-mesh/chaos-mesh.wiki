@@ -1,3 +1,18 @@
+## Weekly Update (Dec,20 - Dec,26) 
+*   **Enhancements** 
+    * [Merge] Add physical machine crd [#2587](https://github.com/chaos-mesh/chaos-mesh/pull/2587) 
+
+*   **Bugfixes** 
+    * [Merge] Chaosd Network: set default value for duplicate and corrupt action && fix partition [#115](https://github.com/chaos-mesh/chaosd/pull/115)
+    * [Merge] Add specific prefix for identifiers of toda and tproxy [#2673](https://github.com/chaos-mesh/chaos-mesh/pull/2673) 
+    * [Merge] Fix build image-chaos-kernel [#2693](https://github.com/chaos-mesh/chaos-mesh/pull/2693) 
+    * [Merge] Chore: nil check when creating stressor [#2655](https://github.com/chaos-mesh/chaos-mesh/pull/2655)  
+
+*   Others  
+    * [Merge] Fefactor: rename, documents and tests for action.Delegate [#2663](https://github.com/chaos-mesh/chaos-mesh/pull/2663)  
+    * [Merge] E2E: dynamically get branch name from env [#2702](https://github.com/chaos-mesh/chaos-mesh/pull/2702) 
+    * [Merge] Setup codecov for master branch [#2679](https://github.com/chaos-mesh/chaos-mesh/pull/2679) 
+
 ## Weekly Update (Dec,13 - Dec,19)
 *   **Enhancements** 
     * [Merge] Feat(metrics): add bpm controlled processes metrics [#2497](https://github.com/chaos-mesh/chaos-mesh/pull/2497) 
