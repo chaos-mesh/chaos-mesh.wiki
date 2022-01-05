@@ -1,3 +1,11 @@
+## Weekly Update (Dec,26 - Dec,31)
+*   **Enhancements** 
+    * [Merge] Chaosctl add physical-machine command [#2642](https://github.com/chaos-mesh/chaos-mesh/pull/2642)
+
+*   **Bugfixes**
+    * [Merge] Dashboard: fix wrong field name in PhysicalMachineChaos [#2724](https://github.com/chaos-mesh/chaos-mesh/pull/2724)
+
+
 ## Weekly Update (Dec,20 - Dec,26) 
 *   **Enhancements** 
     * [Merge] Add physical machine crd [#2587](https://github.com/chaos-mesh/chaos-mesh/pull/2587) 
