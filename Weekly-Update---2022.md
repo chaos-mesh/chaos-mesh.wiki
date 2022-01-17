@@ -1,3 +1,17 @@
+## Weekly Update (Jan,10 - Jan,16) 
+*   **Bugfixes** 
+    * [Merge] Build: fix environment variables in build scripts [#2771](https://github.com/chaos-mesh/chaos-mesh/pull/2771)
+    * [Merge] Fix(chaos-dashboard): ignore the first event on Reconcile that triggered by deleting action [#2698](https://github.com/chaos-mesh/chaos-mesh/pull/2689)
+    * [Merge] Docs: fix the description of GCPChaos [#2791](https://github.com/chaos-mesh/chaos-mesh/pull/2791) [#223](https://github.com/chaos-mesh/website/pull/223)
+
+*   Others 
+    * [Merge] JVMChaos: ignore AgentLoadException when install agent [#2701](https://github.com/chaos-mesh/chaos-mesh/pull/2701)
+    * [Merge] Chore: update checklink config [#2774](https://github.com/chaos-mesh/chaos-mesh/pull/2774)
+    * [Merge] CI: run different jobs depending on the modified files [#2696](https://github.com/chaos-mesh/chaos-mesh/pull/2696)
+    * [Merge] Use github.com/pkg/errors to replace fmt.Errorf and "errors" [#2780](https://github.com/chaos-mesh/chaos-mesh/pull/2780)
+    * [Merge] Bump go to 1.17 [#2754](https://github.com/chaos-mesh/chaos-mesh/pull/2754)
+    * [Merge] Bump version of toda to v0.2.2 [#2747](https://github.com/chaos-mesh/chaos-mesh/pull/2747)
+
 ## Weekly Update (Jan,3 - Jan,9) 
 *   **Enhancements** 
     * [Merge] Feat(chaos dashboard): add deleting status [#2708](https://github.com/chaos-mesh/chaos-mesh/pull/2708) 
