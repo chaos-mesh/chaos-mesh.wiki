@@ -1,3 +1,12 @@
+## Weekly Update (Jan,17 - Jan,23) 
+*   **Enhancements** 
+    * [Merge] BlockChaos: api definition and selector implementation [#2739](https://github.com/chaos-mesh/chaos-mesh/pull/2739) 
+
+*   Others  
+    * [Merge] Byteman: Implement GCHelper and StressHelper [#7](https://github.com/chaos-mesh/byteman-helper/pull/7) [#6](https://github.com/chaos-mesh/byteman-helper/pull/6)
+    * [Merge] Create CHANGELOG.md for each branch [#2798](https://github.com/chaos-mesh/chaos-mesh/pull/2798) [#2800](https://github.com/chaos-mesh/chaos-mesh/pull/2800) [#2801](https://github.com/chaos-mesh/chaos-mesh/pull/2801)
+    * [Merge] Use developer logger for chaos-builder [#2806](https://github.com/chaos-mesh/chaos-mesh/pull/2806)
+
 ## Weekly Update (Jan,10 - Jan,16) 
 *   **Bugfixes** 
     * [Merge] Build: fix environment variables in build scripts [#2771](https://github.com/chaos-mesh/chaos-mesh/pull/2771)
