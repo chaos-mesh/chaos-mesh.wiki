@@ -1,3 +1,15 @@
+## Weekly Update (Feb,7 - Feb,23) 
+*   **Bugfixes**
+    * [Merge] Fix podhttpchaos: check observedGeneration to avoid duplicated applying [#2839](https://github.com/chaos-mesh/chaos-mesh/pull/2839) 
+    * [Merge] Support mode on physical machine chaos [#2866](https://github.com/chaos-mesh/chaos-mesh/pull/2866)
+    * [Merge] Fix: remove empty priorityClassName [#2863](https://github.com/chaos-mesh/chaos-mesh/pull/2863)
+    * [Merge] Fix some errors in install.sh [#2858](https://github.com/chaos-mesh/chaos-mesh/pull/2858) 
+
+*   Others   
+    * [Merge] Unified logger for controller-runtime and fx [#2808](https://github.com/chaos-mesh/chaos-mesh/pull/2808)
+    * [Merge] Rename rs-tproxy to chaos-tproxy [chaos-tproxy#32](https://github.com/chaos-mesh/chaos-tproxy/pull/32)
+    * [Merge] Remove china mainland docker registry mirror in install.sh [#2740](https://github.com/chaos-mesh/chaos-mesh/pull/2740)
+
 ## Weekly Update (Jan,17 - Jan,23) 
 *   **Enhancements** 
     * [Merge] BlockChaos: api definition and selector implementation [#2739](https://github.com/chaos-mesh/chaos-mesh/pull/2739) 
