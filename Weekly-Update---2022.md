@@ -1,4 +1,7 @@
 ## Weekly Update (Feb,7 - Feb,23) 
+
+Release [v2.1.3](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.3), [v2.0.7](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.7) 
+ 
 *   **Bugfixes**
     * [Merge] Fix podhttpchaos: check observedGeneration to avoid duplicated applying [#2839](https://github.com/chaos-mesh/chaos-mesh/pull/2839) 
     * [Merge] Support mode on physical machine chaos [#2866](https://github.com/chaos-mesh/chaos-mesh/pull/2866)
