@@ -1,4 +1,12 @@
-## Weekly Update (Feb,7 - Feb,23) 
+## Weekly Update (Feb,14 - Feb,20)
+*   **Enhancements** 
+    * [Merge] Chaos Daemon support graceful shutdown [#2668](https://github.com/chaos-mesh/chaos-mesh/pull/2688)
+ 
+*   **Bugfixes** 
+    * [Merge] Fix(JVMChaos): find the correct pid by CommName [#2904](https://github.com/chaos-mesh/chaos-mesh/pull/2904)
+    * [Merge] PhysicalMachineChaos: add validate for network bandwidth [#2850](https://github.com/chaos-mesh/chaos-mesh/pull/2850) 
+
+## Weekly Update (Feb,7 - Feb,13) 
 
 Release [v2.1.3](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.3), [v2.0.7](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.0.7) 
  
