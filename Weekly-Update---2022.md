@@ -1,6 +1,6 @@
 ## Weekly Update (Feb,14 - Feb,20)
 *   **Enhancements** 
-    * [Merge] Chaos Daemon support graceful shutdown [#2668](https://github.com/chaos-mesh/chaos-mesh/pull/2688)
+    * [Merge] Chaos Daemon support graceful shutdown [#2668](https://github.com/chaos-mesh/chaos-mesh/pull/2668)
  
 *   **Bugfixes** 
     * [Merge] Fix(JVMChaos): find the correct pid by CommName [#2904](https://github.com/chaos-mesh/chaos-mesh/pull/2904)
