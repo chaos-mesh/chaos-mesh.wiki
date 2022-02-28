@@ -1,3 +1,18 @@
+## Weekly Update (Feb,21 - Feb,27)
+*   **Enhancements** 
+    * [Merge] Feat: OpenAPI to TypeScript API client and form data [#2770](https://github.com/chaos-mesh/chaos-mesh/pull/2770)
+    * [Merge] Add a Tasks manager in chaos daemon for time chaos [#2812](https://github.com/chaos-mesh/chaos-mesh/pull/2812)
+
+*   **Bugfixes** 
+    * [Merge] Fix wrong comment on workflow Dashboard HTTP API [#2947](https://github.com/chaos-mesh/chaos-mesh/pull/2947)
+    * [Merge] Fix(workflow): no more event after accomplished [#2911](https://github.com/chaos-mesh/chaos-mesh/pull/2911)
+    * [Merge] Fix(ui): pod phases should be first letter capitalized [#2915](https://github.com/chaos-mesh/chaos-mesh/pull/2915)
+    * [Merge] Fix `upload-image` action [#2935](https://github.com/chaos-mesh/chaos-mesh/pull/2935)
+
+*   Others 
+    * [Merge] Helm: add TTL configuration on value.yaml and update helm docs [#2921](https://github.com/chaos-mesh/chaos-mesh/pull/2921)
+    * [Merge] Trigger verify action when helm chart is modified [#2937](https://github.com/chaos-mesh/chaos-mesh/pull/2937)
+
 ## Weekly Update (Feb,14 - Feb,20)
 *   **Enhancements** 
     * [Merge] Chaos Daemon support graceful shutdown [#2668](https://github.com/chaos-mesh/chaos-mesh/pull/2668)
