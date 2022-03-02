@@ -1,5 +1,5 @@
 # Chaos Mesh Documentation
 
-The Documentation was been moved to https://chaos-mesh.org
+The documentation has been moved to https://chaos-mesh.org.
 
 
