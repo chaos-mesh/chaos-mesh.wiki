@@ -1,3 +1,16 @@
+## Weekly Update (Feb,28 - Mar,06) 
+*   **Enhancements**  
+    * [Merge] Refactor chaosctl based on ctrlserver [#2950](https://github.com/chaos-mesh/chaos-mesh/pull/2950)
+    * [Merge] API: export one module for a group of api [#2824](https://github.com/chaos-mesh/chaos-mesh/pull/2824) 
+
+*   **Bugfixes** 
+    * [Merge] Fix the issue that StackOverflow error will appear when byteman injected [#2945](https://github.com/chaos-mesh/chaos-mesh/pull/2945)
+    * [Merge] Chaos Dashboard: use pkg log instead of controller-runtime log [#2973](https://github.com/chaos-mesh/chaos-mesh/pull/2973) 
+
+*   Others  
+    * [Merge] Refactor bpm: generate uid for each process; remove identifier lock; remove blockingBuffer [#2918](https://github.com/chaos-mesh/chaos-mesh/pull/2918)
+    * [Merge] Rename rs-tproxy to chaos-tproxy in Dockerfile of chaos-daemon [#2959](https://github.com/chaos-mesh/chaos-mesh/pull/2959) 
+
 ## Weekly Update (Feb,21 - Feb,27)
 *   **Enhancements** 
     * [Merge] Feat: OpenAPI to TypeScript API client and form data [#2770](https://github.com/chaos-mesh/chaos-mesh/pull/2770)
