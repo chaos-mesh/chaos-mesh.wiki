@@ -1,3 +1,23 @@
+## Weekly Update (Mar,07 - Mar,13) 
+*   **Enhancements**  
+    * [Merge] Feat: support cgroup v2 for linux stress experiments [#2928](https://github.com/chaos-mesh/chaos-mesh/pull/2928)
+
+
+*   **Bugfixes** 
+    * [Merge] Fix wrong zero value of HTTPChaos replace body action [#2990](https://github.com/chaos-mesh/chaos-mesh/pull/2990)
+    * [Merge] Fix `ModifyTime` function in arm64 [#3010](https://github.com/chaos-mesh/chaos-mesh/pull/3010)
+    * [Merge] Fix: add the mission context.Context param in bpm/build_darwin [#2996](https://github.com/chaos-mesh/chaos-mesh/pull/2996) 
+
+*   Others 
+    * [Merge] JVMChaos: return error with information [#3004](https://github.com/chaos-mesh/chaos-mesh/pull/3004)
+    * [Merge] Chaos Daemon: remove host IPC [#2869](https://github.com/chaos-mesh/chaos-mesh/pull/2869)
+    * [Merge] Refactor: move GetService out of package pod selector [#3003](https://github.com/chaos-mesh/chaos-mesh/pull/3003)
+    * [Merge] Feat(UI): add storybook for testing [#2994](https://github.com/chaos-mesh/chaos-mesh/pull/2994)
+    * [Merge] Chaos Dashboard: use pkg log instead of controller-runtime log [#2973](https://github.com/chaos-mesh/chaos-mesh/pull/2973)
+    * [Merge] Refactor logging in pkg/metrics and moves log field to struct field [#2912](https://github.com/chaos-mesh/chaos-mesh/pull/2912)
+    * [Merge] Chore: refine logging in pkg time [#2964](https://github.com/chaos-mesh/chaos-mesh/pull/2964)
+
+
 ## Weekly Update (Feb,28 - Mar,06) 
 *   **Enhancements**  
     * [Merge] Refactor chaosctl based on ctrlserver [#2950](https://github.com/chaos-mesh/chaos-mesh/pull/2950)
