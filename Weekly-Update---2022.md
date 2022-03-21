@@ -1,3 +1,18 @@
+## Weekly Update (Mar,14 - Mar,20)
+*   **Enhancements**   
+    * [Merge] AzureChaos: support vm stop/restart and detach disk [#2821](https://github.com/chaos-mesh/chaos-mesh/pull/2821)
+    * [Merge] Feat: Add StatusCheck CRD [#2954](https://github.com/chaos-mesh/chaos-mesh/pull/2954)
+
+*   **Bugfixes**  
+    * [Merge] Fix chaos-daemon selection bug in ctrlserver [#3017](https://github.com/chaos-mesh/chaos-mesh/pull/3017)
+    * [Merge] Fix: add envFollowKubernetesPattern to handle k8s-like format env in helm templates [#2955](https://github.com/chaos-mesh/chaos-mesh/pull/2955)
+    * [Merge] Fix panic with /metrics of chaos-daemon [#3025](https://github.com/chaos-mesh/chaos-mesh/pull/3025)
+
+*   Others  
+    * [Merge] Chore(ui): run in StrictMode [#3029](https://github.com/chaos-mesh/chaos-mesh/pull/3029)
+    * [Merge] ​​Chore: refine logging in pkg/selector/pod [#3002](https://github.com/chaos-mesh/chaos-mesh/pull/3002)
+    * [Merge] Chore: refine logging in pkg/ptrace [#2975](https://github.com/chaos-mesh/chaos-mesh/pull/2975)
+
 ## Weekly Update (Mar,07 - Mar,13) 
 *   **Enhancements**  
     * [Merge] Feat: support cgroup v2 for linux stress experiments [#2928](https://github.com/chaos-mesh/chaos-mesh/pull/2928)
