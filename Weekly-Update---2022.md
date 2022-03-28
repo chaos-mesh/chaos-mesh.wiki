@@ -1,3 +1,13 @@
+## Weekly Update (Mar,21 - Mar,27)
+*   **Bugfixes**  
+    * [Merge] Handle deleting jvmchaos crds when the container holding the jvm rules has been deleted [#2981](https://github.com/chaos-mesh/chaos-mesh/pull/2981)
+    * [Merge] Fix(Dashboard/core): double the column size [#3014](https://github.com/chaos-mesh/chaos-mesh/pull/3014)
+    * [Merge] Ignore process not found while recovering the stress [#145](https://github.com/chaos-mesh/chaosd/pull/145) 
+
+*   Others  
+    * [Merge] Chore: new component checkbox for boolean value [#3019](https://github.com/chaos-mesh/chaos-mesh/pull/3019) 
+    * [Merge] Refactor log [#3032](https://github.com/chaos-mesh/chaos-mesh/pull/3032) [#3035](https://github.com/chaos-mesh/chaos-mesh/pull/3035)
+
 ## Weekly Update (Mar,14 - Mar,20)
 *   **Enhancements**   
     * [Merge] AzureChaos: support vm stop/restart and detach disk [#2821](https://github.com/chaos-mesh/chaos-mesh/pull/2821)
