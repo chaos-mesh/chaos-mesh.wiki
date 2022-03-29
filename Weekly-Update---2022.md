@@ -1,4 +1,7 @@
 ## Weekly Update (Mar,21 - Mar,27)
+
+Release [v2.1.4](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.4)
+
 *   **Bugfixes**  
     * [Merge] Handle deleting jvmchaos crds when the container holding the jvm rules has been deleted [#2981](https://github.com/chaos-mesh/chaos-mesh/pull/2981)
     * [Merge] Fix(Dashboard/core): double the column size [#3014](https://github.com/chaos-mesh/chaos-mesh/pull/3014)
