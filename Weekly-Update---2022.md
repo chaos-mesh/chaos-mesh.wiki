@@ -1,3 +1,24 @@
+## Weekly Update (Mar,28 - Apr,10) 
+*   **Enhancements**    
+    * [Merge] Add dashboard API for StatusCheck [#2972](https://github.com/chaos-mesh/chaos-mesh/pull/2972)
+    * [Merge] Chaosctl add recover subcommand [#3056](https://github.com/chaos-mesh/chaos-mesh/pull/3056)
+    * [Merge] StressChaos: add field to set oom score [#3070](https://github.com/chaos-mesh/chaos-mesh/pull/3070)
+    * [Merge] NetworkChaos: add support for ports in external targets [#2932](https://github.com/chaos-mesh/chaos-mesh/pull/2932) 
+
+*   **Bugfixes**  
+    * [Merge] Appending nonempty when mount fuse [chaos-mesh/toda#31](https://github.com/chaos-mesh/toda/pull/31)
+    * [Merge] Selector: percent selection should select at least one [#3036](https://github.com/chaos-mesh/chaos-mesh/pull/3036) 
+    * [Merge] Fix: cpu stress can not reach pod limit in some situation [#3102](https://github.com/chaos-mesh/chaos-mesh/pull/3102)
+    * [Merge] Fix panic when cpu or memory stress start time is nil [#3104](https://github.com/chaos-mesh/chaos-mesh/pull/3104)
+    * [Merge] Make container runtime socket path and containerd ns configurable and change the socket volume path in pod [#3073](https://github.com/chaos-mesh/chaos-mesh/pull/3073) 
+
+*   Others   
+    * [Merge] Bump go to 1.18 [#3055](https://github.com/chaos-mesh/chaos-mesh/pull/3055)
+    * [Merge] Chore: tidy comments in values.yaml and readme [#3053](https://github.com/chaos-mesh/chaos-mesh/pull/3053)
+    * [Merge] Support setting TTL for schedule and workflow archived data [#3063](https://github.com/chaos-mesh/chaos-mesh/pull/3063)
+    * [Merge] Chore: specify env tags for each branches [#3071](https://github.com/chaos-mesh/chaos-mesh/pull/3071)
+    * [Merge] PhysicalMachineChaos: add remover command in process [#3084](https://github.com/chaos-mesh/chaos-mesh/pull/3084)
+
 ## Weekly Update (Mar,21 - Mar,27)
 
 Release [v2.1.4](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.4)
