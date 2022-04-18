@@ -1,3 +1,18 @@
+## Weekly Update (Apr,11 - Apr,17) 
+*   **Enhancements**    
+    * [Merge] Implement StatusCheck Reconciler [#3037](https://github.com/chaos-mesh/chaos-mesh/pull/3037)
+    * [Merge] Implement StatusCheck in Workflow [#3067](https://github.com/chaos-mesh/chaos-mesh/pull/3067)
+    * [Merge] Make time chaos completely recoverable [#2942](https://github.com/chaos-mesh/chaos-mesh/pull/2942)
+    * [Merge] Chaosd: support “both” direction for network partition [#136](https://github.com/chaos-mesh/chaosd/pull/136) 
+
+*   **Bugfixes**  
+    * [Merge] Fix: set certmanager ca duration [#3128](https://github.com/chaos-mesh/chaos-mesh/pull/3128)
+
+*   Others  
+    * [Merge] Validate cpu load [#3117](https://github.com/chaos-mesh/chaos-mesh/pull/3117)
+    * [Merge] Bump toda version to 0.2.3 [#3131](https://github.com/chaos-mesh/chaos-mesh/pull/3131)
+    * [Merge] Remove host port declare in chaos-daemon-daemonset.yaml [#3123](https://github.com/chaos-mesh/chaos-mesh/pull/3123) 
+
 ## Weekly Update (Mar,28 - Apr,10) 
 *   **Enhancements**    
     * [Merge] Add dashboard API for StatusCheck [#2972](https://github.com/chaos-mesh/chaos-mesh/pull/2972)
