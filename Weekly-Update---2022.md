@@ -1,3 +1,12 @@
+## Weekly Update (Apr,18 - Apr,24) 
+Release [v2.1.5](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.5)
+
+*   Others 
+    * [Merge] Helm: using chaosDaemon.mtls.enabled for chaos-daemon mtls [#3168](https://github.com/chaos-mesh/chaos-mesh/pull/3168)
+    * [Merge] JVMChaos: add a demo for inject fault into HTTP client pool  [byteman-example/pull/4](https://github.com/WangXiangUSTC/byteman-example/pull/4)
+    * [Merge] CI: must update CHANGELOG [#3148](https://github.com/chaos-mesh/chaos-mesh/pull/3148)
+
+
 ## Weekly Update (Apr,11 - Apr,17) 
 *   **Enhancements**    
     * [Merge] Implement StatusCheck Reconciler [#3037](https://github.com/chaos-mesh/chaos-mesh/pull/3037)
