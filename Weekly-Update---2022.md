@@ -1,3 +1,14 @@
+## Weekly Update (Apr,25 - May,08) 
+Release [v2.2.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.2.0)
+*   **Enhancements**   
+    * [Merge]] Feat: next New Workflow in UI [#3185](https://github.com/chaos-mesh/chaos-mesh/pull/3185) 
+
+*   Others 
+    * [Merge] Helm: user could specify certain ca bundle for webhook [#3190](https://github.com/chaos-mesh/chaos-mesh/pull/3190)
+    * [Merge] Helm:  apply failure policy with default value fail to all the webhooks [#3184](https://github.com/chaos-mesh/chaos-mesh/pull/3184)
+    * [Merge] Helm: split out webhook and secret templates [#3159](https://github.com/chaos-mesh/chaos-mesh/pull/3159)
+    * [Merge] Chaosd v1.2.0 released [chaosd/v1.2.0](https://github.com/chaos-mesh/chaosd/releases/tag/v1.2.0)
+
 ## Weekly Update (Apr,18 - Apr,24) 
 Release [v2.1.5](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.1.5)
 
