@@ -1,7 +1,22 @@
+## Weekly Update (May,09 - May,22)
+*   **Enhancements**   
+    * [Merge] Add more status for record [#3170](https://github.com/chaos-mesh/chaos-mesh/pull/3170) 
+
+*   **Bugfixes**   
+    * [Merge] Adapt new version of kubectl [#3258](https://github.com/chaos-mesh/chaos-mesh/pull/3258)
+    * [Merge] Fix endless loop in graceful shutdown of config server [chaos-tproxy#43](https://github.com/chaos-mesh/chaos-tproxy/pull/43) 
+
+*   Others 
+    * [Merge] chaod: add ci test on arm [#168](https://github.com/chaos-mesh/chaosd/pull/168)
+    * [Merge] Chaosd: update chaos-mesh version to 20220511035234-10df92fcde77 [#161](https://github.com/chaos-mesh/chaosd/pull/161) 
+    * [Merge] install.sh: adapt new version of kubectl [#3258](https://github.com/chaos-mesh/chaos-mesh/pull/3258)
+    * [Merge] Chore: add CII best practices badge for Chaos Mesh [#3260](https://github.com/chaos-mesh/chaos-mesh/pull/3260)
+    * [Merge] Customised logger with io.writer [#3197](https://github.com/chaos-mesh/chaos-mesh/pull/3197)
+
 ## Weekly Update (Apr,25 - May,08) 
 Release [v2.2.0](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.2.0)
 *   **Enhancements**   
-    * [Merge]] Feat: next New Workflow in UI [#3185](https://github.com/chaos-mesh/chaos-mesh/pull/3185) 
+    * [Merge] Feat: next New Workflow in UI [#3185](https://github.com/chaos-mesh/chaos-mesh/pull/3185) 
 
 *   Others 
     * [Merge] Helm: user could specify certain ca bundle for webhook [#3190](https://github.com/chaos-mesh/chaos-mesh/pull/3190)
