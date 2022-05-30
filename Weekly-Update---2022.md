@@ -1,3 +1,11 @@
+## Weekly Update (May,23 - May,29)
+*   Others 
+    * [Merge] Run CI and integration test task on arm [#3177](https://github.com/chaos-mesh/chaos-mesh/pull/3177) 
+    * [Merge] Delete unused webhook of PodHTTPChaos [#3291](https://github.com/chaos-mesh/chaos-mesh/pull/3291)
+    * [Merge] Fix the usage of PickVersion in offline installation [#302](https://github.com/chaos-mesh/website/pull/302)
+    * [Merge] Docs: StatusCheck in Workflow [#299](https://github.com/chaos-mesh/website/pull/299)
+    * [Merge] Re-trigger ci 'must_update_changelog' when labels change [#3300](https://github.com/chaos-mesh/chaos-mesh/pull/3300) 
+
 ## Weekly Update (May,09 - May,22)
 *   **Enhancements**   
     * [Merge] Add more status for record [#3170](https://github.com/chaos-mesh/chaos-mesh/pull/3170) 
