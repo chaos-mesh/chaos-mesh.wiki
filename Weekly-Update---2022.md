@@ -1,3 +1,15 @@
+## Weekly Update (May,30 - Jun,5)
+*   **Enhancements**   
+    * [Merge] TimeChaos: support injection on arrch64 [#3088](https://github.com/chaos-mesh/chaos-mesh/pull/3088) 
+    * [Merge] RedisChaos: support setting ache limit [chaosd #163](https://github.com/chaos-mesh/chaosd/pull/163)
+
+
+*   **Bugfixes**   
+     * [Merge] Chaosd: ignore the error when stress-ng process does not exist [chaosd #173](https://github.com/chaos-mesh/chaosd/pull/173)
+
+*   Others
+    * [Merge] RedisChaos: add flag redis-path to sentinel restart [chaosd #172](https://github.com/chaos-mesh/chaosd/pull/172) 
+
 ## Weekly Update (May,23 - May,29)
 *   Others 
     * [Merge] Run CI and integration test task on arm [#3177](https://github.com/chaos-mesh/chaos-mesh/pull/3177) 
