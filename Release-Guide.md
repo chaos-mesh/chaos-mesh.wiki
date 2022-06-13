@@ -43,20 +43,11 @@ dev-env:
   tag: "release-10.11"
 ```
 
-### Step 3 Update Versions in Helm Charts and install.sh
+### Step 3 Update Annotations in Helm Charts and install.sh
 
-This step is required for all the releases(major, minor, bugfix/patch).
+**This step is only required for major or minor version release.** You should skip this step if you are going to release a bugfix/patch version.
 
-You should make a new PR for updating the version in helm charts and `install.sh`:
-
-- `version` and `appVersion` in `helm/chaos-mesh/Chart.yaml`. Please notice that do NOT use prefix `v` in here.
-- Docker image tags in helm charts:
-  - After `2.1.0`, there is only one place need to change: `images.tag` in `helm/chaos-mesh/values.yaml`.
-  - Before `2.1.0`, you should update the image tag for **each image**
-- `version` in help messages of `install.sh`, like `Version of chaos-mesh, default value: <replace-with-version>`.
-- Execute `make check` for updating the versions in generated files.
-
-Then you could make a PR with the above changes into `release-x.y` branch, here is an example: https://github.com/chaos-mesh/chaos-mesh/pull/2631
+Update helm annotation `artifacthub.io/prerelease` to `"false"`, please notice it is a boolean string. 
 
 ### Step 4 Update CHANGELOG.md on target branch
 
