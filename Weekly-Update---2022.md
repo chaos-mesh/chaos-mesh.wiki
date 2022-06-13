@@ -1,8 +1,20 @@
+## Weekly Update (Jun,5 - Jun,12)
+*   **Enhancements**  
+    * [Merge] Feat(UI): support `Suspend` task in next generation New Workflow [#3254](https://github.com/chaos-mesh/chaos-mesh/pull/3254)
+
+*   **Bugfixes**   
+    * [Merge] Fix(UI): space to enter in helper texts [#3335](https://github.com/chaos-mesh/chaos-mesh/pull/3335)
+    * [Merge] Fix for make check does not respect the `env-images.yaml` [#3216](https://github.com/chaos-mesh/chaos-mesh/pull/3216)
+
+*   Others
+    * [Merge] Set certificate.spec.privateKey.rotationPolicy on Certificates [#3325](https://github.com/chaos-mesh/chaos-mesh/pull/3325)
+    * [Merge] Remove not used Clientset in `cmd/chaos-controller-manager/main.go` [#3334](https://github.com/chaos-mesh/chaos-mesh/pull/3334)
+    * [Merge] PhysicalMachineChaos: update stress option type [#3347](https://github.com/chaos-mesh/chaos-mesh/pull/3347)
+
 ## Weekly Update (May,30 - Jun,5)
 *   **Enhancements**   
     * [Merge] TimeChaos: support injection on arrch64 [#3088](https://github.com/chaos-mesh/chaos-mesh/pull/3088) 
     * [Merge] RedisChaos: support setting ache limit [chaosd #163](https://github.com/chaos-mesh/chaosd/pull/163)
-
 
 *   **Bugfixes**   
      * [Merge] Chaosd: ignore the error when stress-ng process does not exist [chaosd #173](https://github.com/chaos-mesh/chaosd/pull/173)
