@@ -1,3 +1,18 @@
+## Weekly Update (Jun,13 - Jun,19)
+Release [v2.3.0-alpha.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.3.0-alpha.1)
+*   **Enhancements**   
+    * [Merge] Chaosd: RadisChaos add Cache Expiration [#175](https://github.com/chaos-mesh/chaosd/pull/175)
+    * [Merge] JVMChaos: support inject fault into MySQL client [#3277](https://github.com/chaos-mesh/chaos-mesh/pull/3277) 
+
+*   **Bugfixes**   
+    * [Merge] PhysicalMachineChaos: update stress options type [#3347](https://github.com/chaos-mesh/chaos-mesh/pull/3347) 
+
+*   Others 
+    * [Merge] Chore: remove release note in pr template [#3372](https://github.com/chaos-mesh/chaos-mesh/pull/3372)
+    * [Merge] Chore: artifact hub annotations [#3355](https://github.com/chaos-mesh/chaos-mesh/pull/3355)
+    * [Merge] CI: ignore microsoft within markdown link check [#3363](https://github.com/chaos-mesh/chaos-mesh/pull/3363) 
+    * [Merge] Tracking Issue: prepare for release 2.3.0, feature status [#3361](https://github.com/chaos-mesh/chaos-mesh/issues/3361) 
+
 ## Weekly Update (Jun,5 - Jun,12)
 *   **Enhancements**  
     * [Merge] Feat(UI): support `Suspend` task in next generation New Workflow [#3254](https://github.com/chaos-mesh/chaos-mesh/pull/3254)
