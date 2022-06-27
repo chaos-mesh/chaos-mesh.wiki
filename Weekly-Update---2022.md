@@ -1,3 +1,9 @@
+## Weekly Update (Jun,20 - Jun,26) 
+Release [v2.3.0-alpha.2](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.3.0-alpha.2)
+*   Others 
+    * [Merge] Renamed all occurrences of chaos testing to chaos-mesh [#3353](https://github.com/chaos-mesh/chaos-mesh/pull/3353)
+    * [Merge] Remove not used globalCacheReader [#3343](https://github.com/chaos-mesh/chaos-mesh/pull/3343)
+
 ## Weekly Update (Jun,13 - Jun,19)
 Release [v2.3.0-alpha.1](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.3.0-alpha.1)
 *   **Enhancements**   
