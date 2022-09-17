@@ -110,6 +110,8 @@ This step is required for all the releases(major, minor, bugfix/patch).
 
 Create a new PR for updating the `CHANGELOG.md` on master branch, you could copy the content from "Step 4".
 
+Then if one entry of `CHANGELOG.md` is included in the versioned release, also remove it from the `Unreleased` section.
+
 ### Step 11 Update document site
 
 TODO: waiting for guide for release new version on document site.
