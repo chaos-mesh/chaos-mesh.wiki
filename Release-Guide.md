@@ -12,7 +12,7 @@ This step is required for all the releases(major, minor, bugfix/patch).
 
 As we maintain a `CHANGELOG.md` on each active branch, we could use it to draft release notes. Changelog is used for developers and Release Notes is used for users, so there are some little differences between them.
 
-- Draft a Release Notes on google docs, here is a Release Notes template: [Google Docs](https://docs.google.com/document/d/1v0P5NQyepEyT4CH8usouyJup_fvOYtsYAz8nbJfn3Jk/edit?usp=sharing)
+- Draft a Release Notes on google docs, here is a Release Notes template: [Google Docs](https://docs.google.com/document/d/1wMo5xYbjkixkVkugBr_9zPJswDFHLMVvYyBxPT3Ha2A/)
 - Collect changelogs from `CHANGELOG.md` on the target branch into Release Notes. There are several patterns for mapping them:
   - Section `Add` in `CHANGELOG.md` is mapped to `New Features` in Release Notes.
   - Section `Changed` with actual "enhanced changes" in `CHANGELOG.md` is mapped to `Enhancements` in Release Notes.
