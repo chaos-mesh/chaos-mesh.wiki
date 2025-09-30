@@ -96,15 +96,7 @@ This step is required for all the releases(major, minor, bugfix/patch).
 - `git push upstream chart-x.y.z`(`upstream` is the remote repo `github.com/chaos-mesh/chaos-mesh`)
 - A GitHub Action would automatically run: https://github.com/chaos-mesh/chaos-mesh/actions/workflows/release_helm_chart.yml. And new helm artifact will be published to https://github.com/chaos-mesh/charts/tree/gh-pages.
 
-### Step 9 Update TiChi Bot Configuration
-
-This step is only required for major or minor version release. You should skip this step if you are going to release a bugfix/patch version.
-
-If new branches are created, you should update the TiChi Bot configuration:
-
-- Make a PR for setting up a new branch: https://github.com/ti-community-infra/configs/blob/992ff03161a42c0b517e4b4239adbf5f94e96a50/prow/config/config.yaml#L1105. Configuration for new branch could be found in existing settings for other branches.
-
-### Step 10 Update CHANGELOG.md on master branch
+### Step 9 Update CHANGELOG.md on master branch
 
 This step is required for all the releases(major, minor, bugfix/patch).
 
@@ -112,9 +104,24 @@ Create a new PR for updating the `CHANGELOG.md` on master branch, you could copy
 
 Then if one entry of `CHANGELOG.md` is included in the versioned release, also remove it from the `Unreleased` section.
 
-### Step 11 Update document site
+### Step 10 Update document site
 
 TODO: waiting for guide for release new version on document site.
+
+### Step 11 Manual final check on local minikube cluster
+
+```bash
+helm repo update
+helm search repo chaos-mesh -l
+
+minikube start
+kubectl create ns chaos-mesh
+helm install chaos-mesh chaos-mesh/chaos-mesh \
+  -n=chaos-mesh \
+  --set chaosDaemon.runtime=containerd \
+  --set chaosDaemon.socketPath=/run/containerd/containerd.sock
+
+```
 
 ## What should I do if any step failed
 
