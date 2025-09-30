@@ -45,7 +45,7 @@ dev-env:
 
 ### Step 3 Update Annotations in Helm Charts and install.sh
 
-**This step is only required for major or minor version release.** You should skip this step if you are going to release a bugfix/patch version.
+Update `helm/chaos-mesh/values.yaml`, field `images.tag` from `latest` to `vx.y.z`.
 
 Update helm annotation `artifacthub.io/prerelease` to `"false"`, please notice it is a boolean string. 
 
